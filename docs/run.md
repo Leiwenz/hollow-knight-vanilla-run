@@ -61,3 +61,21 @@
 | ![游戏显示城市纹章](../screenshots/028-city-crest.jpg) | ![击开宝箱](../screenshots/029-treasure.jpg) |
 
 虚假（Falsehood）已在起点解锁，本次不重复计数。
+
+## 02:09–02:17　祖先山丘
+
+和蜗牛萨满交谈，跳向白色光球，实际出现「已吸收 复仇之魂」。醒来后往右走，第一次快速施法消耗了 33 点灵魂。绕过上层平台，向下劈开木板，从侧室的图腾补满灵魂。
+
+| 吸收法术 | 法术提示 | 补充灵魂 |
+| --- | --- | --- |
+| ![吸收](../screenshots/031-receiving-spell.jpg) | ![复仇之魂](../screenshots/032-vengeful-spirit.jpg) | ![图腾](../screenshots/033-soul-totem.jpg) |
+
+面对长老巴德尔时，先从右侧施法，再处理它吐出的小怪。战斗结束后到左侧拿到灵魂捕手，下劈打穿三层木板，回到萨满处。门开后在长椅上装备了灵魂捕手，剩余 1 个凹槽，326 吉欧。
+
+| 长老巴德尔 | 战斗结束 | 取得护符 |
+| --- | --- | --- |
+| ![交战](../screenshots/034-baldur.jpg) | ![战后](../screenshots/035-baldur-defeated.jpg) | ![灵魂捕手](../screenshots/036-soul-catcher.jpg) |
+
+![已装备灵魂捕手](../screenshots/039-equipped.jpg)
+
+**记录缺口**　[手柄记录](../records/progress.md)第 216、225、231 组的控制循环计数与已落盘采样行数相差 1、2、1。保留能由按键和采样编号相互核实的部分，标为 `observed_partial`。没有补写缺失的输入。
