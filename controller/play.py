@@ -37,6 +37,9 @@ def control(decide,timeout=8,*,scene=None,breakhp=2,period=.025,label="local",de
                 s=read(.65)
                 if s['v']==frame or t-last<period-.004:time.sleep(.001);continue
                 frame=s["v"];last=t
+                if (LIVE/'stop-loop').exists():
+                    (LIVE/'stop-loop').unlink(missing_ok=True)
+                    why='release requested';break
                 if s['scene']!=scene or s['game']!='PLAYING' or s['dead'] or s['paused'] or not s['attached']:
                     why='scene or menu';break
                 if s['hp']!=oldhp:print("HP",s['hp'],"at",round(t,2),s['x'],s['y']);oldhp=s['hp']

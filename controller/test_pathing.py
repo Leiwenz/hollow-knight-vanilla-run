@@ -50,5 +50,13 @@ class TestNavigation(unittest.TestCase):
                 self.assertRaises(ValueError,pathing.travel,key)
             run.assert_not_called()
 
+    def test_raw_inputs(self):
+        from ctl import check_path
+        for room in ('Fungus1_20','Fungus1_20_v02'):
+            check_path(room,'l:2250:x<120 j:325 -:720:land photo')
+            for command in ('l:90 ra:70','df:87','b:1500','x:88','n:1500'):
+                self.assertRaises(ValueError, check_path,room,command)
+        check_path('Fungus1_21','l:90 ra:70')
+
 
 if __name__=='__main__':unittest.main()

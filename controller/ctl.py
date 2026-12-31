@@ -22,6 +22,12 @@ def tiny(x):
     return {k:x.get(k) for k in ('t','scene','game','ui','paused','control','x','y','vx','vy','ground','face','hp','mp','geo','mode','stage','keys','id','status')}
 def log(fn,content):
     with (LOG/fn).open('a',encoding='utf8') as f: f.write(json.dumps(content,ensure_ascii=False,separators=(',',':'))+'\n')
+def check_path(scene,seq):
+    if not scene.startswith('Fungus1_20'):return
+    for word in seq.split():
+        if word in {'photo','terrain','room'}:continue
+        if any(k in word.split(':',1)[0] for k in 'abxfn'):
+            raise ValueError('no strikes or spells in the protected room')
 def send(script,wait=True):
     if time.time()>=end: raise TimeoutError('closed')
     if not script.strip() or len(script.split())>250:raise ValueError(script)
@@ -51,6 +57,7 @@ def run(script='',name=None,verbose=True,trace=False,guard=False):
     words=script.split()
     seq=' '.join([word if ':' in word or word in {'terrain','room','photo'} else (f'-:{word}' if word.isdigit() else f'{word}:90') for word in words])
     if name:seq=(seq+' photo').strip()
+    check_path(a['scene'],seq)
     duration=sum(int(w.split(':')[1]) for w in seq.split() if ':' in w)*.001
     uid=send(seq)
     interrupted=False

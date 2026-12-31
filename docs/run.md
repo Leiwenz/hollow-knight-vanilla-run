@@ -127,3 +127,23 @@
 | 竖井清敌 | 凑齐 50 | 付费 | 叫车 |
 | --- | --- | --- | --- |
 | ![爬虫](../screenshots/056-climber.jpg) | ![50 吉欧](../screenshots/057-fifty.jpg) | ![收费机](../screenshots/058-toll.jpg) | ![鹿角虫](../screenshots/059-stag.jpg) |
+
+## 02:38–02:41　第二轮假骑士
+
+在鹿角站右侧长椅休息，从站外竖井向左上走。穿过低矮通道，到假骑士房间的右上层，清掉门前三只敌人。初次停得过早，站在原地等了 42 秒，向左再走几步才触发战斗。
+
+| 车站长椅 | 门前清场 | 假骑士入场 |
+| --- | --- | --- |
+| ![长椅](../screenshots/060-stag-bench.jpg) | ![大厅](../screenshots/061-hall.jpg) | ![入场](../screenshots/062-second-false-knight.jpg) |
+
+| 蓄力 | 骨钉命中 | 打出硬直 |
+| --- | --- | --- |
+| ![蓄力](../screenshots/063-windup.jpg) | ![挥击](../screenshots/064-slash.jpg) | ![露头](../screenshots/065-stun.jpg) |
+
+## 02:43–02:44　击败假骑士，拿到城市纹章
+
+假骑士三次倒地露头后砸穿地板。跟着落到下层，用骨钉打完最后一轮，调查发光处得到城市纹章，再往左上找到宝箱。正式交战三段手柄循环分别记录 1,994、3,070 和 939 次采样，血量读数始终为 5。这个首领的成就在本次开始前就已达成。
+
+| 地板塌陷前 | 下层补刀 | 城市纹章 | 宝箱 |
+| --- | --- | --- | --- |
+| ![砸地](../screenshots/066-falling-floor.jpg) | ![命中](../screenshots/067-last-stagger.jpg) | ![城市纹章](../screenshots/068-city-crest.jpg) | ![宝箱](../screenshots/069-reward.jpg) |

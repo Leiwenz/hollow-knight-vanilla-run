@@ -381,6 +381,8 @@ class FalseKnight:
         if self.phase == "leap":
             return self._leap(body, dx, radius)
         if self.phase == "windup":
+            if abs(dx)>self.mace+1.68 and eta>.35:
+                return self._out(_move(-away), "close_after_windup")
             return self._out(_move(away) if abs(dx) < self.mace + .7 else "", "out_of_mace")
         if self.phase == "rage" and abs(dx) < self.mace + 1.55:
             return self._out(_move(away), "rage_retreat")

@@ -23,6 +23,9 @@ def fight(what,term,low=None,photo=None):
     snapshots=set()
     def f(s,t):
         nonlocal prev,nextprint,lastmp,idle
+        if s['enemies']:idle=t
+        elif t-idle>3.5 and what in ('fk','baldur','hornet') and s['control'] and s['ground']:
+            return None
         k=unit.step(s)
         if what=='aspid' and unit.seen and unit.quiet>1.8:return None
         phase=getattr(unit,'phase',getattr(unit,'action',''))
