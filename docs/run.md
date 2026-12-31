@@ -239,3 +239,29 @@
 | 高台 | 路牌 | 车站长椅 | 收费机 |
 | --- | --- | --- | --- |
 | ![高台](../screenshots/102-above.jpg) | ![路牌](../screenshots/103-station-sign.jpg) | ![长椅](../screenshots/104-greenpath-station.jpg) | ![投币](../screenshots/105-greenpath-toll.jpg) |
+
+## 03:13–03:17　大黄蜂首战和蛾翼披风
+
+从苍绿之径鹿角站敲铃确认通车，再爬回上方岔路，进入左边的战场。本次经典模式首次交战就击败了大黄蜂。起手有 5 格血、3 点灵魂，第二段两次被飞针击中，最后只剩两格。抓住飞针返回的空隙聚集，再躲开俯冲，完成最后一击。战后在地上调查，游戏显示「已拿到 蛾翼披风」。
+
+| 叫车 | 相遇 | 首战开始 |
+| --- | --- | --- |
+| ![鹿角虫](../screenshots/106-stag-arrival.jpg) | ![相遇](../screenshots/107-face-to-face.jpg) | ![首战](../screenshots/109-hornet.jpg) |
+
+[第一段，36 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/04-hornet-first.mp4) · [第二段，42 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/05-hornet-second.mp4) · [第三段，33 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/06-hornet-third.mp4)
+
+这是分次录制的无声片段，保留暂停画面。三段分别采集 720、774 和 659 次，输出 720、840 和 660 帧，采集延迟时沿用同帧。各段间有几秒空隙。战斗过程的按键另见[手柄记录](../records/progress.md)。
+
+| 起跳 | 空中交锋 | 聚集 |
+| --- | --- | --- |
+| ![跳跃](../screenshots/110-jump.jpg) | ![空中](../screenshots/111-air.jpg) | ![回血](../screenshots/112-focus.jpg) |
+
+| 大黄蜂离开 | 获得冲刺能力 | 守梦者 |
+| --- | --- | --- |
+| ![离开](../screenshots/113-hornet-leaves.jpg) | ![蛾翼披风](../screenshots/114-mothwing.jpg) | ![封印](../screenshots/115-seal.jpg) |
+
+从战场左边向下，第一次地面冲刺越过窄酸沟。第二处直接走落时掉了一格血，回到小岛后用跳跃接冲刺过沟，再交替向左右跳冲上台，向上劈开木板回到高处。
+
+| 地面冲刺 | 跳冲上台 | 开路 |
+| --- | --- | --- |
+| ![冲刺](../screenshots/116-dash.jpg) | ![登台](../screenshots/117-dash-jump.jpg) | ![木板](../screenshots/118-shortcut.jpg) |
