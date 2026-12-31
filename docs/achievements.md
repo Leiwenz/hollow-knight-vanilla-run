@@ -1,23 +1,23 @@
 # 《空洞骑士》Hollow Knight 成就记录
 
-最新缓存记录了 **58 / 63** 项解锁，本次新增 **0** 项。
+最新缓存记录了 **59 / 63** 项解锁，本次新增 **1** 项。
 
 | 快照 | 采样时间（北京时间） | 缓存已解锁 | 待处理标记 |
 | --- | --- | ---: | ---: |
 | [起点](../records/baseline.json) | 2027-01-01 01:21:54 | 58 / 63 | 0 |
-| [最新](../records/latest.json) | 2027-01-01 03:55:32 | 58 / 63 | 0 |
+| [最新](../records/latest.json) | 2027-01-01 04:13:31 | 59 / 63 | 0 |
 
 ## 本次进度
 
-- **本次新增 0 项**
-- **未达成 5 项**　忽略（Neglect）、幸福的夫妇（Happy Couple）、快速完成（Speed Completion）、钢铁之心（Steel Heart）、驱逐（Banishment）
+- **本次新增 1 项**　忽略（Neglect）
+- **未达成 4 项**　幸福的夫妇（Happy Couple）、快速完成（Speed Completion）、钢铁之心（Steel Heart）、驱逐（Banishment）
 - **连接待核 0 项**
 
 本次新增按成就 ID 比对两份本地缓存。起点已解锁的项目不计入新增。如出现解锁回退，或缓存有待处理标记且状态发生变化，该项列入待核。待处理标记为 0 也不能单独证明服务器已同步。
 
 ## 全部成就
 
-起点已达 58 + 本次新增 0 + 未达成 5 + 连接待核 0 = 63
+起点已达 58 + 本次新增 1 + 未达成 4 + 连接待核 0 = 63
 
 | 序号 | 中文名 | English | 成就 ID | 进度 |
 | ---: | --- | --- | --- | --- |
@@ -44,7 +44,7 @@
 | 21 | 升天 | Ascension | `ASCENSION` | 起点已达 |
 | 22 | 幼虫之友 | Grubfriend | `GRUBFRIEND` | 起点已达 |
 | 23 | 蜕变 | Metamorphosis | `METAMORPHOSIS` | 起点已达 |
-| 24 | 忽略 | Neglect | `NEGLECT` | 未达成 |
+| 24 | 忽略 | Neglect | `NEGLECT` | 本次新增 |
 | 25 | 纯粹 | Purity | `NAILSMITH_KILL` | 起点已达 |
 | 26 | 幸福的夫妇 | Happy Couple | `NAILSMITH_SPARE` | 未达成 |
 | 27 | 见证 | Witness | `QUIRREL_EPILOGUE` | 起点已达 |

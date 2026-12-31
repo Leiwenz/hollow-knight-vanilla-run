@@ -375,3 +375,65 @@
 回到村外长椅时血量已满，灵魂为零。
 
 ![从村外长椅继续](../screenshots/168-bench-return.jpg)
+
+## 03:54–04:00　从村外长椅爬出竖井
+
+第一次返程沿右侧墙壁上攀，越过中层和上层守卫后冲得太远，掉回下层，三只飞螳螂追到了同一处。只剩 1 格血时从暂停菜单保存退出，再次从第 4 槽村外长椅出发。第二次先清掉中层的一只飞螳螂，利用上斩和下劈攒灵魂，满血通过之前的追击位置。第一次左墙跳起后没接上冲刺，又落回下层挨了一下。第二次连续蹬墙后立即向右冲刺，终于站上顶口的小台。
+
+| 受围攻 | 重新上攀 | 越过守卫 |
+| --- | --- | --- |
+| ![三只飞螳螂](../screenshots/169-pursuit.jpg) | ![右侧爬墙](../screenshots/170-return-climb.jpg) | ![上层](../screenshots/171-warrior-passed.jpg) |
+
+| 左侧竖缝 | 顶部小台 | 回到真菌荒地上层房间 |
+| --- | --- | --- |
+| ![竖缝](../screenshots/172-left-gap.jpg) | ![小台](../screenshots/173-upper-exit.jpg) | ![返程](../screenshots/174-return-fungal.jpg) |
+
+## 04:00–04:06　下劈与落点
+
+在真菌荒地往左越过两段酸池。回爬时两次连续下劈三朵紫菇，第三弹都撞到了小台右缘。第二次在空中还接了冲刺，同样过不去。随后借中间的菇弹上右侧小台，从那里普通跳到左上，再下劈左侧的菇接冲刺到达出口。
+
+[录像 10 · 三次反弹后没落稳](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/10-fungal-ascent.mp4) · [录像 11 · 加冲刺后仍碰到侧壁](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/11-fungal-ascent-dash.mp4)
+
+| 回到高台 | 酸池 | 第一回 | 第二回 |
+| --- | --- | --- | --- |
+| ![高台](../screenshots/175-upper-fungal.jpg) | ![酸池](../screenshots/176-acid-return.jpg) | ![卡在侧壁](../screenshots/177-three-bounces.jpg) | ![冲刺撞壁](../screenshots/178-three-bounces-dash.jpg) |
+
+| 重新落脚 | 抵达左门 | 下方开关 | 借小菇上台 |
+| --- | --- | --- | --- |
+| ![落脚](../screenshots/179-recovered.jpg) | ![左门](../screenshots/180-left-door.jpg) | ![开关](../screenshots/181-gate.jpg) | ![弹起](../screenshots/182-one-bounce.jpg) |
+
+打开下一间的闸门，从右边的小菇反弹向左冲刺，直接到达小石台。清掉低矮通道里的敌人，接连越过后面三朵紫菇，向上出门。
+
+| 低通道 | 回到高处 | 顶口 |
+| --- | --- | --- |
+| ![低通道](../screenshots/183-tunnel.jpg) | ![石柱](../screenshots/184-high-pillar.jpg) | ![向上出门](../screenshots/185-queens-climb.jpg) |
+
+## 04:06–04:09　王后驿站到苍绿之径
+
+连续跳过两段酸池，进王后驿站，从大厅中间的缺口逐级往下。在左下车站坐长椅，支付 120 吉欧开站，余额从 366 降至 246。跳起敲响铃铛，听完鹿角虫的对话，选择苍绿之径，到站再坐长椅。
+
+| 酸池 | 王后驿站 | 休息 | 开站费用 |
+| --- | --- | --- | --- |
+| ![桥](../screenshots/186-acid-bridge.jpg) | ![大厅](../screenshots/187-queen-station.jpg) | ![长椅](../screenshots/188-queen-bench.jpg) | ![120 吉欧](../screenshots/189-toll.jpg) |
+
+| 鹿角虫到站 | 可选车站 | 抵达苍绿之径 | 长椅 |
+| --- | --- | --- | --- |
+| ![鹿角虫](../screenshots/190-stag-arrives.jpg) | ![站点](../screenshots/191-four-stations.jpg) | ![到站](../screenshots/192-greenpath-return.jpg) | ![长椅](../screenshots/193-greenpath-bench.jpg) |
+
+## 04:09–04:12　忽略 · Neglect 已解锁
+
+从苍绿之径站往右，经顶口进入大黄蜂场地东边的房间。从苔藓冲锋者头顶跳过，沿右端向上爬，走上方窄台绕过苔藓骑士。回到第一次路过左特的房间后，普通小飞虫把骑士撞落一次。借螳螂爪返回中间的小平台，已经看见右侧的头壳和木钉。
+
+| 苔藓冲锋者 | 折回高台 | 远处的头壳 |
+| --- | --- | --- |
+| ![冲锋者](../screenshots/194-moss-charge.jpg) | ![向上](../screenshots/195-moss-tower.jpg) | ![头壳](../screenshots/196-shell-in-sight.jpg) |
+
+04:11:08 在头壳左边停下，Steam 本机记录为 58/63。核对画面，没有巨型复仇蝇和还在挣扎的左特。原地向右按一次普通骨钉攻击，白色头壳被打到平台右边，木钉还在原位。身后的小飞虫撞掉 1 格血。04:11:35 再次核对为 59/63，新增 `NEGLECT`，待处理标记为 0。前 3 槽旧文件均与开局核验一致。
+
+[录像 12 · 击飞左特头壳，14 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/12-neglect.mp4) · [核对 63 项成就](achievements.md)
+
+| 出刀前 | 击飞 | 头壳落到平台外 |
+| --- | --- | --- |
+| ![头壳及木钉](../screenshots/197-zote-shell.jpg) | ![上扬](../screenshots/198-neglect.jpg) | ![落下](../screenshots/199-shell-falling.jpg) |
+
+从游戏菜单保存退出，确认选中第 4 槽后，回到苍绿之径站长椅。

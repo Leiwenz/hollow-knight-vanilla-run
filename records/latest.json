@@ -1,8 +1,8 @@
 {
   "appid": 367520,
-  "sampled_at": "2027-01-01T03:55:32+08:00",
+  "sampled_at": "2027-01-01T04:13:31+08:00",
   "pending": 0,
-  "achieved": 58,
+  "achieved": 59,
   "total": 63,
   "achievements": [
     {
@@ -147,7 +147,7 @@
       "id": "NEGLECT",
       "zh": "忽略",
       "en": "Neglect",
-      "achieved": false
+      "achieved": true
     },
     {
       "id": "NAILSMITH_KILL",

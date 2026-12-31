@@ -3,7 +3,7 @@
 from math import isfinite, sqrt
 
 
-ROOMS = frozenset(f"Fungus2_{i}" for i in range(10, 15))
+ROOMS = frozenset(f"Fungus2_{i}" for i in (*range(10, 15), 18))
 FOOT = 1.390625
 GRAVITY = 47.4
 TERMINAL = 20.948
@@ -44,10 +44,11 @@ class Pogo:
         if not isfinite(self.start_x) or not (35 <= lead_ms <= 125 and 0 <= brake_ms <= 90):
             raise ValueError("检查起跳 x、出刀提前量或收方向提前量")
         if scene is not None and scene not in ROOMS:
-            raise ValueError("仅支持 Fungus2_10 至 Fungus2_14")
+            raise ValueError("仅支持 Fungus2_10 至 Fungus2_14 和 Fungus2_18")
         self.scene = scene
         self.lead = lead_ms / 1000
         self.brake = brake_ms / 1000
+        self.dash_at = None
         self.index = 0                   # 已确认的强弹次数
         self.reason = None
         self.events = []                 # (动作, 从 0 起的目标序号, 时间, x, 脚底间距, vy)
@@ -150,6 +151,17 @@ class Pogo:
         if landing:
             if self.falling and gap < -.50:
                 return self._stop("missed_platform")
+            # 最后一弹的水平距离过长时，升至平台以上再冲刺。
+            if self.dash_at is not None:
+                if t-self.dash_at < .095:
+                    return self.dash_dir+'c'
+                if t-self.dash_at < .277:
+                    return ''
+            elif (s.get('dash') and self.index and abs(tx-self.from_x) >= 7.0 and
+                  .337 <= age <= .507 and gap >= .45 and abs(dx) >= 4.52 and steer):
+                self.dash_at, self.dash_dir = t, steer
+                self.events.append(("dash", self.index, t, x, gap, vy))
+                return steer+'c'
             return steer
         if vy > 2.5:
             return steer + ("j" if self.index == 0 else "")

@@ -22,6 +22,15 @@ def tiny(x):
     return {k:x.get(k) for k in ('t','scene','game','ui','paused','control','x','y','vx','vy','ground','face','hp','mp','geo','mode','stage','keys','id','status')}
 def log(fn,content):
     with (LOG/fn).open('a',encoding='utf8') as f: f.write(json.dumps(content,ensure_ascii=False,separators=(',',':'))+'\n')
+def check_shell(a,seq):
+    # Manually check the broken mask in the current frame before opting in.
+    if (seq.split()[:2]!=['a:95','-:259'] or seq not in ('a:95 -:259','a:95 -:259 photo')
+            or a['scene']!='Fungus1_20_v02' or not a['claw'] or not a['dash']
+            or a['game']!='PLAYING' or a['paused'] or not a['ground']
+            or not a['control'] or a['mode']!=0 or a['dead'] or a['face']!=1
+            or not 44.15<a['x']<45.56 or not 13.26<a['y']<13.6
+            or any(e['name']!='Buzzer' for e in a['enemies'])):
+        raise ValueError('not at the inspected shell')
 def check_path(scene,seq):
     if not scene.startswith('Fungus1_20'):return
     for word in seq.split():
@@ -46,7 +55,7 @@ def status(s):
     if s['stage']:v+=' '+s['stage']
     if s['enemies']: v+=' | '+' '.join(f"{e['name']}/{e['anim']}({e['x']:.1f},{e['y']:.1f})" for e in s['enemies'][:8])
     return v
-def run(script='',name=None,verbose=True,trace=False,guard=False):
+def run(script='',name=None,verbose=True,trace=False,guard=False,*,shell=False):
     a=read()
     if a['attached']!=True:raise RuntimeError('unavailable')
     if not script and not name:
@@ -57,7 +66,8 @@ def run(script='',name=None,verbose=True,trace=False,guard=False):
     words=script.split()
     seq=' '.join([word if ':' in word or word in {'terrain','room','photo'} else (f'-:{word}' if word.isdigit() else f'{word}:90') for word in words])
     if name:seq=(seq+' photo').strip()
-    check_path(a['scene'],seq)
+    if shell:check_shell(a,seq)
+    else:check_path(a['scene'],seq)
     duration=sum(int(w.split(':')[1]) for w in seq.split() if ':' in w)*.001
     uid=send(seq)
     interrupted=False
