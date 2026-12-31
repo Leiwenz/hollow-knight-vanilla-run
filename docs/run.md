@@ -579,3 +579,47 @@
 | 长椅 | 站铃 | 旅行菜单 |
 | --- | --- | --- |
 | ![长椅](../screenshots/263-resting-bench.jpg) | ![站铃](../screenshots/264-resting-bell.jpg) | ![鹿角站](../screenshots/265-resting-stag.jpg) |
+
+## 05:12–05:17　从德特茅斯翻回国王山道
+
+乘鹿角虫回镇，从升降梯上到街面，坐椅存进度。镇西崖顶向外突出，连续蹬墙时最后先往右让开崖沿，再折回来。翻过国王山道的大坑后沿旧路下到底层。
+
+| 回镇 | 崖顶 | 坍塌的山道 |
+| --- | --- | --- |
+| ![德特茅斯](../screenshots/266-back-home.jpg) | ![崖顶](../screenshots/267-kings-pass.jpg) | ![大坑](../screenshots/268-great-pit.jpg) |
+
+最左端的隐藏竖井要在三处尖刺之间换边蹬墙。第一次错过上方小台，滑落到井内的安全处。第二次跳上小台，经过上方出口，打碎木撑到呼啸悬崖。
+
+| 底部通道 | 井中浮台 | 呼啸悬崖 |
+| --- | --- | --- |
+| ![底层](../screenshots/269-tutorial-bottom.jpg) | ![浮台](../screenshots/270-hidden-shaft.jpg) | ![新区域](../screenshots/271-howling-cliffs.jpg) |
+
+## 05:17–05:20　点燃梦魇灯笼
+
+穿过呼啸悬崖，经过战士墓碑，沿断崖向下。靠右击碎隐藏墙，从里面的小井下去，向左敲木撑，再向右打通第二层墙。
+
+| 墓碑 | 下崖 | 第一层墙 | 密室入口 |
+| --- | --- | --- | --- |
+| ![墓碑](../screenshots/272-warrior-tomb.jpg) | ![下崖](../screenshots/273-cliff-descent.jpg) | ![墙](../screenshots/274-hidden-door.jpg) | ![密室](../screenshots/275-chamber.jpg) |
+
+在最右端对着遗体蓄力挥出梦之钉，出现红色圆环。回到灯炉旁，分几次敲击只出现火星，连续快速敲击后主灯和周围的火一起亮起。
+
+[梦之钉唤醒遗体](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/20-troupe-lantern.mp4) · [点亮灯炉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/21-summoning.mp4)
+
+| 遗体 | 梦之钉 | 骨钉击打灯炉 | 点燃 |
+| --- | --- | --- | --- |
+| ![遗体](../screenshots/276-troupe-remains.jpg) | ![红色圆环](../screenshots/277-red-dream.jpg) | ![火星](../screenshots/278-strike.jpg) | ![火焰](../screenshots/279-lit.jpg) |
+
+## 05:20–05:22　帐篷出现，收到格林之子
+
+在游戏内选择「退出到菜单」让游戏自动保存，核对选中第 4 槽后重新进入，从德特茅斯长椅出发。镇西多了两顶帐篷。进入主帐篷见格林，听他说明跟随格林之子寻找火焰的任务。
+
+| 主帐篷 | 见到团长 | 任务说明 |
+| --- | --- | --- |
+| ![帐篷](../screenshots/280-tents.jpg) | ![团长](../screenshots/281-grimm.jpg) | ![寻找火焰](../screenshots/282-flames.jpg) |
+
+回到长椅，取下灵魂捕手，装上占两格的格林之子。第一轮三个火焰图标都是空的。
+
+| 当前物品 | 护符说明 | 已装备 |
+| --- | --- | --- |
+| ![物品](../screenshots/283-inventory.jpg) | ![护符](../screenshots/284-grimmchild.jpg) | ![已装备](../screenshots/285-equipped.jpg) |

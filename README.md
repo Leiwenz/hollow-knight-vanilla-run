@@ -21,9 +21,9 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 | ![左特的头壳](screenshots/197-zote-shell.jpg) | ![骨钉击飞头壳](screenshots/198-neglect.jpg) |
 
 <!-- current -->
-第 4 槽经典模式已穿过水晶山峰暗室，在安息之地拿到梦之钉并坐上车站长椅。
+第 4 槽经典模式已取得梦之钉，点亮呼啸悬崖的梦魇灯笼，装备格林之子。正收集第一轮火焰。
 
-[梦境 35 跳](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/18-dream-platforms.mp4) · [梦之钉实录](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4)
+[梦境 35 跳](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/18-dream-platforms.mp4) · [取得梦之钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4) · [点燃灯炉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/21-summoning.mp4)
 <!-- end-current -->
 
 ## 起点
