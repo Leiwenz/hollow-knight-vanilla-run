@@ -483,3 +483,21 @@
 | ![击败](../screenshots/220-guard-down.jpg) | ![343](../screenshots/221-343-geo.jpg) | ![388](../screenshots/222-388-geo.jpg) |
 
 [录像 15 · 从 388 到 433 吉欧，含从站内出发、蹬墙、战斗、拾取、返站休息](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/15-husk-guard.mp4)。往返需要每次经过房间、打倒敌人、拾取散落的吉欧，再回到长椅。
+
+## 04:26–04:53　攒够提灯与矿区门票
+
+第一次找回暗影并打倒守卫后余额 343 吉欧。接着完成了 [34 趟从车站长椅出发并回到原椅的往返](../records/guard-trips.md)，每趟收入 45 吉欧，合计 1,530，最终余额 1,873。加上第一次击败守卫的 45，共从 35 次战斗中拿到 1,575 吉欧。没有用找回暗影的 298 吉欧重复记账。
+
+![出发前站内长椅显示 1873 吉欧](../screenshots/223-1873-geo.jpg)
+
+## 04:53–04:55　光蝇灯笼
+
+乘鹿角虫到德特茅斯，从车站下层乘梯，先去左边碰到门，折回升降梯右侧，用骨钉打下开关才回到街道。在斯莱的店里确认价格，支付 1,800 吉欧。物品栏里选中光蝇灯笼时，显示剩余 73 吉欧。保存回到十字路站。
+
+| 镇站升降梯 | 开关 | 斯莱开店 |
+| --- | --- | --- |
+| ![升降梯](../screenshots/224-dirtmouth-lift.jpg) | ![开关](../screenshots/225-lift-lever.jpg) | ![开店](../screenshots/226-sly-shop.jpg) |
+
+| 购买确认 | 物品栏与余额 |
+| --- | --- |
+| ![购买光蝇灯笼](../screenshots/227-buy-lantern.jpg) | ![73 吉欧](../screenshots/228-lantern.jpg) |
