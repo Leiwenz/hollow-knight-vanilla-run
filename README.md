@@ -21,7 +21,9 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 | ![左特的头壳](screenshots/197-zote-shell.jpg) | ![骨钉击飞头壳](screenshots/198-neglect.jpg) |
 
 <!-- current -->
-第 4 槽已磨钉一次、[开通城市仓库站](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/28-station.mp4)，重返水晶山峰。格林之子第一轮火焰已收集 [2/3](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/27-flame-two.mp4)。
+**已保存退出 · 北京时间 06:48**。第 4 槽为经典模式，最后休息点在水晶山峰下层。已磨钉一次、[开通城市仓库站](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/28-station.mp4)、收集第一轮 [2/3 团火焰](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/27-flame-two.mp4)。[矿区最后一次攀登](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/29-crystal-ascent.mp4)到达上层激光区，尚未取得水晶之心。
+
+本次通过 Unity Doorstop 临时加载自写的 [KnightPad 虚拟手柄](controller/README.md)，由程序根据画面和只读状态按键。已撤下临时文件，退出后复核 1,785 个官方文件均匹配，前 3 槽校验无变化。
 
 [取得梦之钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4) · [点燃灯炉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/21-summoning.mp4) · [苍绿之径收焰](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/23-grimmkin.mp4) · [首次磨钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/25-first-sharpening.mp4)
 <!-- end-current -->

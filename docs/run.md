@@ -852,3 +852,28 @@
 | 顶部 | 右落 | 等光束 | 向下的光束 |
 | --- | --- | --- | --- |
 | ![尖刺顶部](../screenshots/390-laser-ledge.jpg) | ![落地](../screenshots/391-drop.jpg) | ![等待](../screenshots/392-clear-tunnel.jpg) | ![激光击中](../screenshots/393-crossfire.jpg) |
+
+## 06:43–06:48　通过上层激光横道，保存退出
+
+在下层打矿工攒灵魂，回到长椅休息后再出发。经过矿工竖井时用灵魂回了两格血。进入激光区时还剩四格，这次越过投镐矿工，爬上尖刺旁的竖井。右落后收回暗影里的 10 吉欧，余额从 19 回到 29。
+
+[看这段攀登录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/29-crystal-ascent.mp4)
+
+| 长椅和灵魂 | 暗影追来 | 分段等光束 |
+| --- | --- | --- |
+| ![长椅](../screenshots/394-mines-rest.jpg) | ![暗影](../screenshots/395-shadow.jpg) | ![等待](../screenshots/396-hold.jpg) |
+
+在横道中央停了一下，等朝下的激光转开，再冲向右墙。沿浮台折返向上，越过先前倒下的位置。靠近顶部的两只激光虫再次击中骑士，剩两格血。尚未取得水晶之心，格林之子第一轮仍为两团火焰。
+
+| 穿过横道 | 右侧小台 | 浮台 |
+| --- | --- | --- |
+| ![横道尽头](../screenshots/397-past-beam.jpg) | ![右侧](../screenshots/398-ledge.jpg) | ![浮台](../screenshots/399-rise.jpg) |
+| ![上方光束](../screenshots/400-upper.jpg) | ![受击](../screenshots/401-last-hit.jpg) | ![保存确认](../screenshots/402-save.jpg) |
+
+### 本轮结束
+
+北京时间 06:48，选择游戏的“退出到菜单”，确认自动保存并返回标题。第 4 槽为经典模式，最后休息点是水晶山峰下层长椅。重新载入时需从长椅重新攀登。Steam 客户端成就为 59/63，待处理为零。第 1、2、3 槽及其历史文件与开局前的校验记录一致。
+
+![返回标题](../screenshots/403-title.jpg)
+
+退出进程后，撤下本轮临时加载器、配置和 KnightPad。再次按本机 Steam 清单核验，1,785 个官方文件大小和 SHA-1 全部匹配，缺失及不匹配均为零。清单外文件仍为 108 个。控制器的运行方式与限制见[源码说明](../controller/README.md)。
