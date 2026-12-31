@@ -4,6 +4,8 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 
 [查看 63 项中英成就清单](docs/achievements.md)
 
+[下载 3 分 42 秒实战选段](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/part-01-highlights.mp4) · [章节和剪辑说明](docs/highlights.md)
+
 [无声实战录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/tag/run-20270101) · [实战截图与经过](docs/run.md) · [手柄记录](records/progress.md) · [守卫往返明细](records/guard-trips.md) · [控制器说明与源码](controller/README.md)
 
 第一轮钢魂在苍绿之径结束。第二轮使用同一槽位的经典模式，钢铁之心仍需钢魂通关。详见[实战记录](docs/run.md)。

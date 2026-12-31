@@ -1,0 +1,266 @@
+[
+  {
+    "chapter": "01　长老巴德尔",
+    "file": "01-elder-baldur.mp4",
+    "sha256": "ff047c371765dbdef251b57bea867d07920df33f779d35aa9c64d3902010515c",
+    "frames": 460,
+    "keep": [
+      [
+        0,
+        303
+      ]
+    ]
+  },
+  {
+    "chapter": "02　苍绿之径",
+    "file": "02-greenpath.mp4",
+    "sha256": "983edbb6b6619680e0fd20034345784e8e6e6acf06a9a054f04cac4ab3aa1c07",
+    "frames": 320,
+    "keep": [
+      [
+        0,
+        275
+      ]
+    ]
+  },
+  {
+    "chapter": "03　第一次路过左特",
+    "file": "03-zote-pass.mp4",
+    "sha256": "5b83dadeb1c44b5b15450486384cf2f2cff7aa7c85628aa299f696391d8a987a",
+    "frames": 340,
+    "keep": [
+      [
+        0,
+        282
+      ]
+    ]
+  },
+  {
+    "chapter": "04　大黄蜂 · 开战",
+    "file": "04-hornet-first.mp4",
+    "sha256": "8ec95da1005781111c56ce94136850160c176ef6eb0fb30fb088cb57cea61cbd",
+    "frames": 720,
+    "keep": [
+      [
+        0,
+        720
+      ]
+    ]
+  },
+  {
+    "chapter": "05　大黄蜂 · 飞针",
+    "file": "05-hornet-second.mp4",
+    "sha256": "660aa92ce54420e33a7507d7acf99e11bf571d6c3592e7185fd224041b1ee65a",
+    "frames": 840,
+    "keep": [
+      [
+        0,
+        469
+      ],
+      [
+        686,
+        724
+      ]
+    ]
+  },
+  {
+    "chapter": "06　大黄蜂 · 终战",
+    "file": "06-hornet-third.mp4",
+    "sha256": "d695f4f743cc2a5dc06fdebef897470ea2fba9201e026f5a81ace3d1f6f2b5a2",
+    "frames": 660,
+    "keep": [
+      [
+        0,
+        85
+      ],
+      [
+        328,
+        346
+      ],
+      [
+        451,
+        551
+      ]
+    ]
+  },
+  {
+    "chapter": "07　紫菇 · 连续下劈",
+    "file": "07-purple-mushrooms.mp4",
+    "sha256": "48b547dede1b64749577f17d46ed168e07a3d70ea86bc1c7006b1fee791092dd",
+    "frames": 140,
+    "keep": [
+      [
+        0,
+        100
+      ]
+    ]
+  },
+  {
+    "chapter": "08　下劈穿过酸池",
+    "file": "08-purple-acid.mp4",
+    "sha256": "ff30c25807aaed9a4a8a0de3bd0684b3c5940dcb5821060a08cf03310d2e9787",
+    "frames": 100,
+    "keep": [
+      [
+        0,
+        65
+      ]
+    ]
+  },
+  {
+    "chapter": "09　螳螂爪和第一次蹬墙",
+    "file": "09-mantis-claw.mp4",
+    "sha256": "0227ffebdf2870d70252daa360b5a4489bd664a325ffdfac0699c4794b3e7f0a",
+    "frames": 660,
+    "keep": [
+      [
+        42,
+        466
+      ]
+    ]
+  },
+  {
+    "chapter": "10　真菌荒地 · 尝试落台",
+    "file": "10-fungal-ascent.mp4",
+    "sha256": "d9bf626f4e2cf504346ee493242f0b3e5786fb6b5db65854d5f1474572a58f26",
+    "frames": 260,
+    "keep": [
+      [
+        51,
+        118
+      ]
+    ]
+  },
+  {
+    "chapter": "11　冲刺与侧壁",
+    "file": "11-fungal-ascent-dash.mp4",
+    "sha256": "c71778040a2bf9153cf566901778e23b68392ee25c84dfe2142f315c718066e1",
+    "frames": 200,
+    "keep": [
+      [
+        79,
+        150
+      ]
+    ]
+  },
+  {
+    "chapter": "12　忽略 · 骨钉击飞头壳",
+    "file": "12-neglect.mp4",
+    "sha256": "edd28f84860de62e71d8a3923edb37bb3e6ee921061803915c603195690b2bfb",
+    "frames": 280,
+    "keep": [
+      [
+        78,
+        135
+      ]
+    ]
+  },
+  {
+    "chapter": "13　格鲁兹之母 · 开战",
+    "file": "13-gruz-mother.mp4",
+    "sha256": "d1287ff723bb1dbf7ac899aca90826fbed90ce99ffdb4e5e485e5b0b07630063",
+    "frames": 1300,
+    "keep": [
+      [
+        68,
+        99
+      ],
+      [
+        221,
+        253
+      ],
+      [
+        352,
+        393
+      ],
+      [
+        497,
+        537
+      ],
+      [
+        644,
+        676
+      ],
+      [
+        782,
+        794
+      ],
+      [
+        914,
+        937
+      ],
+      [
+        1061,
+        1090
+      ],
+      [
+        1202,
+        1218
+      ]
+    ]
+  },
+  {
+    "chapter": "14　格鲁兹之母 · 最后一击",
+    "file": "14-gruz-mother.mp4",
+    "sha256": "9cb4dceb22e9c45705d3bb4324cceb74ff7c23e248e0c38390e985d0c93328d8",
+    "frames": 1560,
+    "keep": [
+      [
+        60,
+        83
+      ],
+      [
+        200,
+        223
+      ],
+      [
+        325,
+        352
+      ],
+      [
+        450,
+        468
+      ],
+      [
+        634,
+        645
+      ],
+      [
+        818,
+        863
+      ],
+      [
+        971,
+        987
+      ],
+      [
+        1091,
+        1112
+      ],
+      [
+        1227,
+        1238
+      ],
+      [
+        1341,
+        1357
+      ],
+      [
+        1462,
+        1485
+      ]
+    ]
+  },
+  {
+    "chapter": "15　十字路守卫 · 从 388 到 433",
+    "file": "15-husk-guard.mp4",
+    "sha256": "b9145a99f65aa6fbad9a971a19884b27c80a644fe2d52568fc305374fafd8d6a",
+    "frames": 960,
+    "keep": [
+      [
+        0,
+        875
+      ]
+    ]
+  }
+]
