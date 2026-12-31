@@ -533,3 +533,49 @@
 | 第二趟的暗影 | 首次掉刺的窄柱 |
 | --- | --- |
 | ![暗影](../screenshots/241-crystal-shade.jpg) | ![窄柱](../screenshots/242-spikes.jpg) |
+
+## 05:05–05:08　通过暗室，落入安息之地
+
+未能在再次死亡前取回暗影，丢失 25 吉欧。在低顶窄柱上直接平冲，连过两段，下一次失败发生在末尾水晶爬虫处。最终一趟无伤跳到末段，撞到暗影后在刺上复位，剩 3 格血。跳冲越过爬虫，穿门，从竖井落到安息之地。这一段没有收回暗影。
+
+[暗室连续跳跃和落刺复位，23 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/17-crystal-hunters.mp4) · 录像在最后一次跳过爬虫前结束。
+
+| 中段落脚 | 低顶下平冲之后 | 第二只猎手 | 前次死亡处 |
+| --- | --- | --- | --- |
+| ![落脚](../screenshots/243-first-half.jpg) | ![低顶](../screenshots/244-low-ceiling.jpg) | ![第二只猎手](../screenshots/245-second-hunter.jpg) | ![爬虫](../screenshots/246-final-crawler.jpg) |
+
+| 末段遭遇暗影 | 出门后 | 安息之地 |
+| --- | --- | --- |
+| ![暗影](../screenshots/247-last-platform.jpg) | ![井](../screenshots/248-well.jpg) | ![落地](../screenshots/249-resting-grounds.jpg) |
+
+## 05:08–05:10　守梦者石碑和梦境
+
+从落点一路向右，在三尊雕像前检查碑文。对话结束后被拉进梦境，沿白蛾点亮的浮台向右走。
+
+| 检查石碑 | 碑文 | 守梦者出现 |
+| --- | --- | --- |
+| ![石碑](../screenshots/250-monument.jpg) | ![碑文](../screenshots/251-inscription.jpg) | ![对话](../screenshots/252-dreamers.jpg) |
+
+| 入梦 | 白蛾现身 | 第一段跳跃 |
+| --- | --- | --- |
+| ![入梦](../screenshots/253-dream-entry.jpg) | ![白蛾](../screenshots/254-moth.jpg) | ![浮台](../screenshots/255-hop.jpg) |
+
+| 第二段落地 | 第三段 | 第四段终点 |
+| --- | --- | --- |
+| ![第二段](../screenshots/256-second-landing.jpg) | ![第三段](../screenshots/257-third-crossing.jpg) | ![第四段](../screenshots/258-moth-shrine.jpg) |
+
+四段共 35 跳，一次通过。到神像前聆听白蛾，走近光点拾取梦之钉。约 05:11 出现「已拿到 梦之钉」，随后在先知屋中醒来。
+
+[梦境 35 跳实录，54 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/18-dream-platforms.mp4) · [取得梦之钉，31 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4)
+
+| 聆听 | 拾取 | 梦之钉 | 先知 |
+| --- | --- | --- | --- |
+| ![聆听](../screenshots/259-listen.jpg) | ![拾取](../screenshots/260-dream-nail.jpg) | ![确认](../screenshots/261-dream-nail-confirmed.jpg) | ![醒来](../screenshots/262-seer.jpg) |
+
+## 05:11–05:12　开通安息之地鹿角站
+
+先知屋外中间的井可往下落，在鹿角站路牌处右转。坐椅回满 5 格血，扳下开关，跳起敲铃。站点列表现在包括德特茅斯、遗忘十字路、苍绿之径、王后驿站和安息之地。
+
+| 长椅 | 站铃 | 旅行菜单 |
+| --- | --- | --- |
+| ![长椅](../screenshots/263-resting-bench.jpg) | ![站铃](../screenshots/264-resting-bell.jpg) | ![鹿角站](../screenshots/265-resting-stag.jpg) |

@@ -20,6 +20,12 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 | --- | --- |
 | ![左特的头壳](screenshots/197-zote-shell.jpg) | ![骨钉击飞头壳](screenshots/198-neglect.jpg) |
 
+<!-- current -->
+第 4 槽经典模式已穿过水晶山峰暗室，在安息之地拿到梦之钉并坐上车站长椅。
+
+[梦境 35 跳](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/18-dream-platforms.mp4) · [梦之钉实录](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4)
+<!-- end-current -->
+
 ## 起点
 
 北京时间 2027 年 1 月 1 日，启动前与游戏收到 Steam 统计后的两次本机记录均为 **58 / 63**，待提交的变更为零。已有 58 项不计作本次成果。已从空白的第 4 槽开始，保留前 3 槽及其历史文件。
