@@ -623,3 +623,25 @@
 | 当前物品 | 护符说明 | 已装备 |
 | --- | --- | --- |
 | ![物品](../screenshots/283-inventory.jpg) | ![护符](../screenshots/284-grimmchild.jpg) | ![已装备](../screenshots/285-equipped.jpg) |
+
+## 05:22–05:28　寻找第一团火焰
+
+带着格林之子坐鹿角虫到苍绿之径。沿车站外的长井下行，途中避开捕虫草，打掉一只苔藓敌人，穿过喷气区域时受伤。到下层拉杆处，冲过横闸击中开关，等闸门打开再下落。下一间走上层，向右跨过酸池，看到火焰。
+
+| 护符同行 | 竖井中段 | 下层横闸 |
+| --- | --- | --- |
+| ![随行](../screenshots/286-pet.jpg) | ![竖井](../screenshots/287-across.jpg) | ![开关](../screenshots/288-lever.jpg) |
+
+| 下层岔路 | 火焰标记 | 亲族出现 |
+| --- | --- | --- |
+| ![岔路](../screenshots/289-below.jpg) | ![火焰](../screenshots/290-burning.jpg) | ![亲族](../screenshots/291-kin.jpg) |
+
+[初次交手时的一段录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/22-green-fire.mp4)。正面追赶时，亲族会后退。改为在突进即将经过脚下时短跳下劈。三次命中攒到 33 点灵魂，趁亲族传送时凝聚，血量从 2 格回到 3 格。
+
+约 05:28，后续下劈又攒到了灵魂，朝亲族施放复仇之魂。战场红光消失，出现「火焰已收集」。打开护符栏，已装备的格林之子下方亮起第一个火焰。**第一轮 1/3**。
+
+[下劈、施法、提示与护符确认，29 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/23-grimmkin.mp4)
+
+| 交战时凝聚 | 收集提示 | 护符第一格 |
+| --- | --- | --- |
+| ![凝聚](../screenshots/292-heal.jpg) | ![收集](../screenshots/293-flame-collected.jpg) | ![第一轮进度](../screenshots/294-one-of-three.jpg) |
