@@ -61,6 +61,13 @@ def travel(plan,name=None,stop=True,debug=False):
             print('damage or interruption; controls released')
             if s['game']=='PLAYING' and not s['control'] and not s['paused'] and not s['dead']:s=run('-:2350:move 48',None,False)
     finally:
+        last=read()
+        if (not last['bench'] and last['game']=='PLAYING' and not last['dead']
+                and (last['hp']<init['hp'] or last['hp']<=2 or any(
+                    e.get('kind') in ('enemy','projectile') and 'Pigeon' not in e['name']
+                    and abs(e['y']-last['y']) < 8 and abs(e['x']-last['x']) < 14
+                    for e in last['enemies']))):
+            stop=True
         if stop:s=pause(name)
         elif name:s=run('',name)
         else:print(status(read()))

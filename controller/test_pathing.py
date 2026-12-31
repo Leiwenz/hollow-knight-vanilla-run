@@ -8,7 +8,7 @@ import pathing
 class TestNavigation(unittest.TestCase):
     def sample(self, **changes):
         fields=dict(scene="Tutorial_01",paused=False,game="PLAYING",
-                    dead=False,mode=0,hp=5,x=50,y=11,ground=True,control=True)
+                    dead=False,mode=0,hp=5,x=50,y=11,ground=True,control=True,bench=False,enemies=[])
         fields.update(changes)
         return fields
 
@@ -57,6 +57,14 @@ class TestNavigation(unittest.TestCase):
             for command in ('l:90 ra:70','df:87','b:1500','x:88','n:1500'):
                 self.assertRaises(ValueError, check_path,room,command)
         check_path('Fungus1_21','l:90 ra:70')
+
+    def test_stop_for_nearby_enemy_or_last_masks(self):
+        for a in [self.sample(hp=1), self.sample(hp=2),
+                  self.sample(enemies=[dict(name='Mosquito',kind='enemy',x=58,y=15)])]:
+            with patch.object(pathing,'read',return_value=a), patch.object(pathing,'resume',return_value=a), \
+                 patch.object(pathing,'run',return_value=a), patch.object(pathing,'pause') as pause:
+                pathing.travel('30',stop=False)
+                pause.assert_called_once()
 
 
 if __name__=='__main__':unittest.main()
