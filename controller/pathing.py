@@ -68,7 +68,10 @@ def travel(plan,name=None,stop=True,debug=False):
                     and abs(e['y']-last['y']) < 8 and abs(e['x']-last['x']) < 14
                     for e in last['enemies']))):
             stop=True
-        if stop:s=pause(name)
+        if stop and name and os.getenv('PEEK') and last['game']=='PLAYING' and not last['dead']:
+            try:run('',name,False)
+            finally:s=pause()
+        elif stop:s=pause(name)
         elif name:s=run('',name)
         else:print(status(read()))
     return s

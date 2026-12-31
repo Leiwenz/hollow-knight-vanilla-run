@@ -28,8 +28,9 @@ class TestNavigation(unittest.TestCase):
         with patch.object(play,'read',return_value=a), patch.object(play,'status',return_value='paused'), \
              patch.object(play,'run',return_value=a) as runner:
             self.assertRaises(RuntimeError,play.resume)
-            self.assertEqual(runner.call_count,1)
-            self.assertNotIn('j',runner.call_args.args[0])
+            self.assertEqual(sum('p:' in act.args[0] for act in runner.call_args_list),1)
+            self.assertTrue(all('j' not in act.args[0] for act in runner.call_args_list))
+            self.assertTrue(all(act.args[0].isdigit() for act in runner.call_args_list[1:]))
 
     def test_missed_landing_or_damage(self):
         for end in [self.sample(x=55), self.sample(x=55,y=14,hp=4,interrupted=True)]:

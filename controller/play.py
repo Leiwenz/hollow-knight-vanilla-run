@@ -10,7 +10,9 @@ def resume():
     s=read()
     if s['paused']:
         if s['ui']!='ContinueButton':raise ValueError(status(s))
-        s=run("p:80 270",None,False)
+        s=run("p:70 91",None,False)
+        if s['paused'] or s['game']!='PLAYING':
+            s=run("130",None,False)
         if s['paused'] or s['game']!='PLAYING':raise RuntimeError(status(s))
     return s
 def pause(name=None):

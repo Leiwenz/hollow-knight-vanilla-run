@@ -203,3 +203,39 @@
 | 遇到暗影 | 取回后重新登上高台 |
 | --- | --- |
 | ![暗影](../screenshots/087-shade.jpg) | ![332 吉欧](../screenshots/088-geo-restored.jpg) |
+
+## 02:59–03:07　上层通道和竖井
+
+从尖刺上方绕到右侧高台，再折向左砍藤蔓，借落台越过尖刺。接下来经过长廊和两段竖井。喷毒敌人堵住低顶过道时，先用骨钉砍中后后退，攒够灵魂再施法。被俯冲飞虫打落时一度只剩 1 格血，靠沿路击中的灵魂回血。
+
+| 尖刺上的石台 | 长廊 | 低顶过道 |
+| --- | --- | --- |
+| ![石台](../screenshots/089-vine-over-spikes.jpg) | ![长廊](../screenshots/090-green-hall.jpg) | ![过道](../screenshots/091-underpass.jpg) |
+
+| 飞虫 | 上层的缺口 | 从上方折返 |
+| --- | --- | --- |
+| ![飞虫](../screenshots/092-high-ledge.jpg) | ![上层](../screenshots/093-upper-passage.jpg) | ![竖井](../screenshots/094-tall-room.jpg) |
+
+## 03:08–03:10　苔藓骑士
+
+先跳过沉睡的苔藓骑士，右边的门挡住了去路。等它起身后用复仇之魂、骨钉和下劈应战。过门前聚集一次，剩 4 格血、415 吉欧。
+
+| 沉睡 | 门被封住 | 远程攻击 | 战后 |
+| --- | --- | --- | --- |
+| ![沉睡](../screenshots/095-dormant.jpg) | ![拦路](../screenshots/096-knight.jpg) | ![草球](../screenshots/097-grass-ball.jpg) | ![放行](../screenshots/098-open.jpg) |
+
+## 03:10–03:13　从左特下方经过，开通苍绿之径鹿角站
+
+第一次进入 `Fungus1_20_v02` 后走下层。开头被飞虫和爬虫阻挡，后段一路向左，从西侧底洞离开。按起始场景筛出的 22 组记录，均未发送骨钉、施法或梦之钉按键。这里只是保留「忽略」的前置条件，是否解锁仍要以后续回访和 Steam 结果核验。
+
+[走下层穿过房间后半段的 17 秒录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/03-zote-pass.mp4)共采集 339 次，输出 340 帧。
+
+| 东侧入口 | 走下层 | 左侧出口 |
+| --- | --- | --- |
+| ![东侧](../screenshots/099-east-entry.jpg) | ![下层](../screenshots/100-low-road.jpg) | ![左侧](../screenshots/101-west-exit.jpg) |
+
+下一间走上方的三块小平台，越过下方的苔藓骑士。中层遇到苔藓冲锋者，剩 1 格血。顺着车站路牌前往左侧长椅，恢复至 5 格血。投币 140 吉欧，剩下 275。
+
+| 高台 | 路牌 | 车站长椅 | 收费机 |
+| --- | --- | --- | --- |
+| ![高台](../screenshots/102-above.jpg) | ![路牌](../screenshots/103-station-sign.jpg) | ![长椅](../screenshots/104-greenpath-station.jpg) | ![投币](../screenshots/105-greenpath-toll.jpg) |
