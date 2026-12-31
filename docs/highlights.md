@@ -24,3 +24,24 @@ python -B -X utf8 tools/highlights.py ".\clips" ".\part-01.mp4"
 ```
 
 本次成片共 4,439 帧，SHA-256 为 `bf1722ffbf26c17e8edbef6f98453fbb19fb33e9f58463be2f8e6d55adb111a4`。不同编码器版本的输出哈希可能不同。
+
+## 第二辑　从水晶山峰到泪水之城
+
+[下载第二辑 MP4](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/part-02-highlights.mp4)　960 × 540，20 帧每秒，3 分 34.90 秒，10 个章节，无声。取自编号 16 到 25 的游戏窗口录像。各段保留正常速度，剪去部分等待。暗室中的受伤和复位、战斗中的失误也保留在片中。梦境一段保留完整 54 秒。
+
+| 起点 | 内容 |
+| --- | --- |
+| 00:00.00 | 矿井攀爬 |
+| 00:24.05 | 水晶猎手 |
+| 00:37.05 | 梦境 35 跳 |
+| 01:31.05 | 取得梦之钉 |
+| 01:52.50 | 唤醒遗体 |
+| 02:07.45 | 灯炉点燃 |
+| 02:18.10 | 格林亲族的突进 |
+| 02:36.70 | 第一团火焰 |
+| 02:51.70 | 城市纹章 |
+| 03:14.25 | 首次磨钉 |
+
+[第二辑剪辑清单和逐段校验值](../records/highlights-02.json)。将原片放入 clips 目录，运行 `python tools/highlights.py --part 2 clips part-02-highlights.mp4` 即可重剪。
+
+第二辑共 4,298 帧，SHA-256 为 `a28e46a4d75a88a6f4b90385bf479c9576ac0928ee7e61320c9117a58788ae78`。

@@ -59,5 +59,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('clip_folder',type=Path)
     p.add_argument('output',type=Path)
+    p.add_argument('--part',type=int,choices=(1,2),default=1)
     a=p.parse_args()
+    if a.part==2:PLAN=PLAN.with_name('highlights-02.json')
     render(a.clip_folder,a.output)

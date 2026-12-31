@@ -1,0 +1,166 @@
+[
+  {
+    "chapter": "16　矿井攀爬",
+    "file": "16-crystal-stairs.mp4",
+    "sha256": "359509f2e9b9679ec7630e77d8764bad244b94f27aaa7d7bc4b2ce90da6c4191",
+    "frames": 520,
+    "keep": [
+      [
+        0,
+        481
+      ]
+    ]
+  },
+  {
+    "chapter": "17　水晶猎手",
+    "file": "17-crystal-hunters.mp4",
+    "sha256": "374235141a4d31e2c963ba74acc48a5e00da6978cc498356f2249b26c1b361ba",
+    "frames": 460,
+    "keep": [
+      [
+        0,
+        211
+      ],
+      [
+        305,
+        354
+      ]
+    ]
+  },
+  {
+    "chapter": "18　梦境 35 跳",
+    "file": "18-dream-platforms.mp4",
+    "sha256": "4c4ad02b659c3a44449184009b92e6bc7ad45020126c77ab3f234372ca37904c",
+    "frames": 1080,
+    "keep": [
+      [
+        0,
+        1080
+      ]
+    ]
+  },
+  {
+    "chapter": "19　取得梦之钉",
+    "file": "19-dream-nail.mp4",
+    "sha256": "2225c329fd701c9933e2c60321211bcc8236df2909ee56a65ee214d90e79da04",
+    "frames": 620,
+    "keep": [
+      [
+        0,
+        168
+      ],
+      [
+        218,
+        479
+      ]
+    ]
+  },
+  {
+    "chapter": "20　唤醒遗体",
+    "file": "20-troupe-lantern.mp4",
+    "sha256": "c5ba1f2afb34706a8598353e33679a053201e6f4300b9b04d71eaf5347e90672",
+    "frames": 820,
+    "keep": [
+      [
+        0,
+        105
+      ],
+      [
+        157,
+        351
+      ]
+    ]
+  },
+  {
+    "chapter": "21　灯炉点燃",
+    "file": "21-summoning.mp4",
+    "sha256": "f42636bc75317c47554fb8d4f7e2e3a9137c8a8222b45f123125387ad4c19352",
+    "frames": 480,
+    "keep": [
+      [
+        0,
+        213
+      ]
+    ]
+  },
+  {
+    "chapter": "22　格林亲族的突进",
+    "file": "22-green-fire.mp4",
+    "sha256": "eafd80a1b4ac92847f7ddd05625507ed4dbcf3ca5f58cacc07d57ee17d2b1a7f",
+    "frames": 520,
+    "keep": [
+      [
+        0,
+        203
+      ],
+      [
+        211,
+        380
+      ]
+    ]
+  },
+  {
+    "chapter": "23　第一团火焰",
+    "file": "23-grimmkin.mp4",
+    "sha256": "527521875c0f55bbc4c1eb19fd1d1503f08c1a2c16a332f70d4615c8a8e51eb0",
+    "frames": 580,
+    "keep": [
+      [
+        0,
+        96
+      ],
+      [
+        193,
+        287
+      ],
+      [
+        380,
+        490
+      ]
+    ]
+  },
+  {
+    "chapter": "24　城市纹章",
+    "file": "24-city-crest.mp4",
+    "sha256": "5f98168a35ca04b54bbba98c9ede87d1fcc881a8904616800e407675be753513",
+    "frames": 620,
+    "keep": [
+      [
+        0,
+        94
+      ],
+      [
+        191,
+        414
+      ],
+      [
+        467,
+        601
+      ]
+    ]
+  },
+  {
+    "chapter": "25　首次磨钉",
+    "file": "25-first-sharpening.mp4",
+    "sha256": "048327b97f7b5ca10367a44a21fb82989b2a690533790e3241ee36dcdc0762d0",
+    "frames": 660,
+    "keep": [
+      [
+        0,
+        74
+      ],
+      [
+        98,
+        182
+      ],
+      [
+        220,
+        287
+      ],
+      [
+        472,
+        660
+      ]
+    ]
+  }
+]
