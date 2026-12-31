@@ -822,3 +822,33 @@
 | 找到暗影 | 12 加 6 |
 | --- | --- |
 | ![暗影所在](../screenshots/373-shade.jpg) | ![收回吉欧](../screenshots/374-recovered.jpg) |
+
+## 06:34–06:40　矿井竖带、飞镐和激光
+
+进入上一层，从左侧爬上第一层矿道。左边两名矿工、右边一名矿工，中间还有一堵铁栅。第一趟没躲开飞镐，下一趟也倒在这里，丢掉了前面带来的 18 吉欧。
+
+| 低通道 | 飞镐 | 上层甲虫 |
+| --- | --- | --- |
+| ![第一层](../screenshots/375-first-belt.jpg) | ![飞镐](../screenshots/376-flying-axes.jpg) | ![水晶甲虫](../screenshots/377-armor.jpg) |
+
+改为先向右蹬墙，从矿工头顶左冲，借左侧竖带上升。沿上层通道右行，跳过小缺口。在平台左沿等新暗影浮上来，击中两次，恢复魂槽。这一次暗影没有携带吉欧。继续往上，借长传送带爬到幼虫门旁，从顶口进入激光区。
+
+| 小缺口 | 暗影 | 竖井上方 | 顶层 |
+| --- | --- | --- | --- |
+| ![过缺口](../screenshots/378-gap.jpg) | ![暗影](../screenshots/379-shade-below.jpg) | ![上到安全平台](../screenshots/380-miners-passed.jpg) | ![幼虫还在门后](../screenshots/381-grub-gate.jpg) |
+
+等激光扫过，走下层通道到最右边，连续三次贴墙跳，再朝左跳冲，顺利落在中间的平台。向左遇到一名投镐矿工，剩一格血爬过尖刺竖井。站在顶部的小平台观察时，第二只激光虫绕了下来，在这里被击倒。
+
+| 入口 | 光束 | 右墙 | 左冲落点 |
+| --- | --- | --- | --- |
+| ![入口](../screenshots/382-laser-cave.jpg) | ![光束](../screenshots/383-laser.jpg) | ![右墙](../screenshots/384-wall.jpg) | ![落点](../screenshots/385-clean-landing.jpg) |
+| ![窄台](../screenshots/386-narrow.jpg) | ![尖刺](../screenshots/387-spikes.jpg) | ![顶部](../screenshots/388-glint.jpg) | ![被击倒](../screenshots/389-laser-hit.jpg) |
+
+
+## 06:40–06:43　越过上层尖刺
+
+从矿区下层长椅再走一趟。这次到了尖刺上方直接右落，成功进入两只激光虫之间的窄道。等正上方的虫子转到柱子右侧后，沿地面冲刺，没躲过下一道向下的激光，再次从长椅出发。
+
+| 顶部 | 右落 | 等光束 | 向下的光束 |
+| --- | --- | --- | --- |
+| ![尖刺顶部](../screenshots/390-laser-ledge.jpg) | ![落地](../screenshots/391-drop.jpg) | ![等待](../screenshots/392-clear-tunnel.jpg) | ![激光击中](../screenshots/393-crossfire.jpg) |
