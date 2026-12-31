@@ -331,3 +331,47 @@
 | 路牌 | 村外长椅 | 折返 |
 | --- | --- | --- |
 | ![路牌](../screenshots/145-bench-sign.jpg) | ![长椅](../screenshots/146-village-bench.jpg) | ![反弹](../screenshots/147-pogo-back.jpg) |
+
+## 03:43–03:47　借紫菇回到中层，进入螳螂村
+
+从村外长椅向上折返。第一次跳到紫菇下方撞了头，后来从左边起跳，下劈借力落在窄台上。两只飞螳螂在半空拦截，回头清掉后用一次小跳加冲刺到路牌下，向左下劈第二朵紫菇弹上中层。跳过守门的螳螂战士，从左门入村。
+
+| 第一朵紫菇 | 中层通道 | 入村跳台 | 螳螂村 |
+| --- | --- | --- | --- |
+| ![反弹](../screenshots/148-village-mushroom.jpg) | ![守门战士](../screenshots/149-village-passage.jpg) | ![跳台](../screenshots/150-village-pit.jpg) | ![螳螂村](../screenshots/151-mantis-village.jpg) |
+
+在村口阶梯下击退飞螳螂，聚集两次，从 3 格血回到满血。中央地板闸门仍关闭，横穿时被守卫打掉一格，继续向左。
+
+| 村口 | 闸门上方 | 底层左侧 |
+| --- | --- | --- |
+| ![村口战后](../screenshots/152-flyer-cleared.jpg) | ![过桥受伤](../screenshots/153-closed-bridge.jpg) | ![飞螳螂](../screenshots/154-low-path.jpg) |
+
+## 03:47–03:54　拿到螳螂爪
+
+从左下角的开关下方起跳，用骨钉向上打亮开关。折返途中在中央闸门挨打，一度只剩 1 格血和 16 点灵魂。从右侧阶梯回到上层，引开守卫，躲过它的突刺。飞螳螂俯冲时下劈反弹，再用上斩攒够一次聚集的灵魂。在后面的战斗中又回血两次。
+
+| 打亮开关 | 底层折返 | 引开守卫 |
+| --- | --- | --- |
+| ![开关](../screenshots/155-switch-lit.jpg) | ![折返](../screenshots/156-back-under.jpg) | ![引开守卫](../screenshots/157-luring-warrior.jpg) |
+
+| 下劈反弹 | 聚集回血 | 第二个缺口 | 失足 |
+| --- | --- | --- | --- |
+| ![反弹](../screenshots/158-counter-dive.jpg) | ![回血](../screenshots/159-focus.jpg) | ![台沿](../screenshots/160-jump-edge.jpg) | ![落回下层](../screenshots/161-missed-jump.jpg) |
+
+第二个缺口第一次多走了一步，按跳跃时脚已离开平台。走底层绕回，第二次直接起跳接空中冲刺，落在了爪架下方。沿左侧三块窄台向上跳，中途又被飞螳螂撞回下层。再次爬上去后从顶部竖井落下，拿到螳螂爪，沿左墙连续蹬跳回到顶部。此时 2 格血、356 吉欧。
+
+[实机视频 09 · 拾取螳螂爪和第一次连续蹬墙，33 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/09-mantis-claw.mp4)
+
+| 过缺口 | 左侧窄台 | 爪架 |
+| --- | --- | --- |
+| ![过缺口](../screenshots/162-across-gap.jpg) | ![窄台](../screenshots/163-climb.jpg) | ![爪架](../screenshots/164-rack.jpg) |
+
+| 取得螳螂爪 | 连续蹬墙后 | 原版自动保存提示 |
+| --- | --- | --- |
+| ![已拿到](../screenshots/165-mantis-claw.jpg) | ![井口](../screenshots/166-wall-jump.jpg) | ![保存](../screenshots/167-save-menu.jpg) |
+
+经游戏内“退出到菜单”自动保存，再选择第 4 槽。选档画面显示真菌荒地、356 吉欧、50 分钟。
+
+回到村外长椅时血量已满，灵魂为零。
+
+![从村外长椅继续](../screenshots/168-bench-return.jpg)
