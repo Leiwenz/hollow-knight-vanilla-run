@@ -437,3 +437,49 @@
 | ![头壳及木钉](../screenshots/197-zote-shell.jpg) | ![上扬](../screenshots/198-neglect.jpg) | ![落下](../screenshots/199-shell-falling.jpg) |
 
 从游戏菜单保存退出，确认选中第 4 槽后，回到苍绿之径站长椅。
+
+## 04:12–04:22　格鲁兹之母与斯莱
+
+从苍绿之径站乘鹿角虫回遗忘十字路，坐上站内长椅。从站外竖井下去，绕过喷吐敌人，打掉跳怪，沿右侧通道到达一对闸门，见到沉睡的格鲁兹之母。
+
+| 鹿角虫 | 竖井 | 初遇 |
+| --- | --- | --- |
+| ![选择十字路](../screenshots/200-back-crossroads.jpg) | ![喷吐敌人](../screenshots/201-spitter.jpg) | ![睡着的格鲁兹之母](../screenshots/202-sleep.jpg) |
+
+起手连砍三次，再用复仇之魂与上斩。连续砸地时挨了好几下，利用它远离的间隙两次聚集回到 2 格血。最后一次被撞到左墙后，在它落地时从右边挥钉，格鲁兹之母倒下，角色还剩 1 格血。拾取了 50 吉欧。
+
+[录像 13 · 开战和第一次残血](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/13-gruz-mother.mp4) · [录像 14 · 后半场和最后一击](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/14-gruz-mother.mp4)。两段均为选段，保留了暂停判断的时间，两段之间有间隔。
+
+| 开战 | 迎头相撞 | 上斩 | 聚集 |
+| --- | --- | --- | --- |
+| ![出刀](../screenshots/203-mother.jpg) | ![受伤](../screenshots/204-charge.jpg) | ![上斩](../screenshots/205-upslash.jpg) | ![回血](../screenshots/206-focus.jpg) |
+
+| 空中挥钉 | 最后一击 | 倒下 |
+| --- | --- | --- |
+| ![挥钉](../screenshots/207-airborne.jpg) | ![最后一击](../screenshots/208-last-nail.jpg) | ![倒下](../screenshots/209-gruz-fell.jpg) |
+
+幼虫出现后退回右墙，靠出刀积攒灵魂，分两次聚集恢复 3 格血。最后一只幼虫又撞掉了 1 格，等它飞回来后解决。右闸升起，再聚集恢复到 4 格血。从右侧绕到下层，在两只敌人之间受到伤害后冲入小屋。与斯莱对话至他邀请骑士回地表找他，随后保存返回站内长椅。
+
+| 幼虫出现 | 右墙下 | 最后一只 | 通过闸门 |
+| --- | --- | --- | --- |
+| ![幼虫](../screenshots/210-gruzzers.jpg) | ![右墙下](../screenshots/211-corner.jpg) | ![击败最后一只](../screenshots/212-last-gruzzer.jpg) | ![右闸打开](../screenshots/213-gate-open.jpg) |
+
+| 小屋内 | 对话后 |
+| --- | --- |
+| ![斯莱](../screenshots/214-sly.jpg) | ![斯莱醒来](../screenshots/215-sly-awake.jpg) |
+
+## 04:22–04:29　十字路守卫与照明费用
+
+打算买提灯再去矿区。沿鹿角站外竖井左墙连续蹬跳，从上层左出口进入守卫所在的房间。第一次被震波打到，近身挥钉后又吃了一记重击，最后躲闪太晚，死在守卫面前。回到长椅时吉欧为 0。
+
+| 守卫 | 失手 | 返场看到暗影 | 取回吉欧 |
+| --- | --- | --- | --- |
+| ![守卫](../screenshots/216-guard-room.jpg) | ![受击](../screenshots/217-guard-hit.jpg) | ![左边的暗影](../screenshots/218-guard-shade.jpg) | ![取回298](../screenshots/219-recovered-298.jpg) |
+
+返场用复仇之魂穿过守卫打到暗影，298 吉欧全部回到身上。等守卫抬手时靠近挥钉，立刻向右冲刺拉开，等它跺地再跳过震波。第一回击败守卫收到了 45 吉欧，在车站长椅坐下时为 343 吉欧。第二回未受伤，回站时为 388 吉欧。
+
+| 守卫倒下 | 第一次结算 | 第二次结算 |
+| --- | --- | --- |
+| ![击败](../screenshots/220-guard-down.jpg) | ![343](../screenshots/221-343-geo.jpg) | ![388](../screenshots/222-388-geo.jpg) |
+
+[录像 15 · 从 388 到 433 吉欧，含从站内出发、蹬墙、战斗、拾取、返站休息](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/15-husk-guard.mp4)。往返需要每次经过房间、打倒敌人、拾取散落的吉欧，再回到长椅。
