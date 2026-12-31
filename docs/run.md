@@ -792,3 +792,33 @@
 | ![两团火焰](../screenshots/356-two-of-three.jpg) | ![越过尖刺](../screenshots/357-over-spikes.jpg) | ![城市仓库](../screenshots/358-storerooms-bench.jpg) |
 
 [交战片段](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/26-storerooms.mp4) · [最后一击、收集提示与护符页](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/27-flame-two.mp4)
+
+## 06:22–06:26　开通城市仓库站
+
+车站长椅可以免费休息，坐车前还要给收费机投 200 吉欧。折返仓库，沿平台左侧下降，把飞行哨兵引到下层，连续向上出刀。右边的尽头有一本漫游者日记。第一趟回来有 196 吉欧，又下去打了一趟，捡到 205 吉欧时只剩两格血。用游戏菜单保存退出，重进第 4 槽，回到刚才的长椅。
+
+| 飞行哨兵 | 飞行哨兵追到下层 | 漫游者日记 | 凑齐车费 |
+| --- | --- | --- | --- |
+| ![飞行哨兵](../screenshots/359-flying-sentry.jpg) | ![仓库下层](../screenshots/360-low-vault.jpg) | ![拾取](../screenshots/361-wanderer.jpg) | ![199 加 6](../screenshots/362-last-coins.jpg) |
+
+[车站实录](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/28-station.mp4)。付完钱剩 5 吉欧。敲铃叫来鹿角虫，选遗忘十字路，向水晶山峰出发。
+
+| 付费 | 铃铛 | 鹿角虫 | 目的地 |
+| --- | --- | --- | --- |
+| ![付费](../screenshots/363-fare.jpg) | ![铃铛](../screenshots/364-bell.jpg) | ![鹿角虫](../screenshots/365-stag.jpg) | ![遗忘十字路](../screenshots/366-travel.jpg) |
+
+
+## 06:26–06:34　重返水晶山峰
+
+回到遗忘十字路后，从右上角已付过路费的入口进矿。过传送带去下层长椅时，先挨了矿工一击，接着被飞镐击倒，留下 6 吉欧。从城市仓库再搭车，第二次改从高台起跳。冲过矿工后只剩一格血，这次赶到了长椅。
+
+| 下层矿工 | 飞镐 | 第二次走高台 |
+| --- | --- | --- |
+| ![下层矿工](../screenshots/367-before-miner.jpg) | ![飞镐](../screenshots/368-pickaxe.jpg) | ![高台](../screenshots/369-second-approach.jpg) |
+| ![冲过矿工](../screenshots/370-passed-miner.jpg) | ![长椅休息](../screenshots/371-crystal-rest.jpg) | ![上层通道](../screenshots/372-upper-tunnel.jpg) |
+
+回头击败下层矿工，带着 12 吉欧蹬墙到上层。暗影留在上一层的房间，被墙隔开。从右侧竖井下落，第一次落得太深，重新攀上来再向左收住，打中暗影两次。灵魂槽复原，6 吉欧也拿回来了。
+
+| 找到暗影 | 12 加 6 |
+| --- | --- |
+| ![暗影所在](../screenshots/373-shade.jpg) | ![收回吉欧](../screenshots/374-recovered.jpg) |

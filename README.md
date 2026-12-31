@@ -21,7 +21,7 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 | ![左特的头壳](screenshots/197-zote-shell.jpg) | ![骨钉击飞头壳](screenshots/198-neglect.jpg) |
 
 <!-- current -->
-Steam 已取得 **59/63**，本轮新增「忽略」。第 4 槽已磨钉一次、通过泪水之城塔顶封门战、抵达城市仓库长椅。格林之子第一轮火焰已收集 [2/3](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/27-flame-two.mp4)。
+第 4 槽已磨钉一次、[开通城市仓库站](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/28-station.mp4)，重返水晶山峰。格林之子第一轮火焰已收集 [2/3](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/27-flame-two.mp4)。
 
 [取得梦之钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4) · [点燃灯炉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/21-summoning.mp4) · [苍绿之径收焰](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/23-grimmkin.mp4) · [首次磨钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/25-first-sharpening.mp4)
 <!-- end-current -->
