@@ -167,3 +167,17 @@
 在萨满左侧的长椅装备灵魂捕手。护符占两槽，剩余一槽，离开时有 266 吉欧。
 
 ![装备后](../screenshots/075-equipped.jpg)
+
+## 02:51–02:53　重过第一轮失足的酸池
+
+入口处第二只长老巴德尔被击退后，沿左上的平台进入苍绿之径，进房时有 4 格血。用复仇之魂打掉上层敌人，原地等了约 4 秒，等毒气散开后到左边沿起跳。这次从起跳到落地保持 4 格血。
+
+[越过酸池的 16 秒录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/02-greenpath.mp4)共采集 319 次，输出 320 帧。后续路段在另一只喷毒敌人处掉了两格血，继续往左越过几处石柱。从下一间的右侧小平台向上绕到长椅，恢复到 5 格血，剩 323 吉欧。
+
+| 入口守卫 | 再入苍绿之径 | 等待毒气消散 |
+| --- | --- | --- |
+| ![长老巴德尔](../screenshots/076-entrance.jpg) | ![入口](../screenshots/077-greenpath-retry.jpg) | ![毒气](../screenshots/078-poison.jpg) |
+
+| 已过第一段酸池 | 连跳石柱 | 高处长椅 |
+| --- | --- | --- |
+| ![过池](../screenshots/079-across.jpg) | ![石柱](../screenshots/080-acid-pillars.jpg) | ![长椅](../screenshots/081-greenpath-bench.jpg) |
