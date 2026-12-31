@@ -21,9 +21,9 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 | ![左特的头壳](screenshots/197-zote-shell.jpg) | ![骨钉击飞头壳](screenshots/198-neglect.jpg) |
 
 <!-- current -->
-格林之子第一轮已收集 **1/3**。第 4 槽已进入泪水之城，找到圣巢印章并售给里姆。钉子匠花费 250 吉欧完成首次骨钉升级。
+格林之子第一轮已收集 **1/3**。第 4 槽已完成首次骨钉升级，打开泪城塔楼的升降梯闸门。
 
-[梦境 35 跳](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/18-dream-platforms.mp4) · [梦之钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4) · [点燃灯炉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/21-summoning.mp4) · [苍绿之径收焰](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/23-grimmkin.mp4)
+[取得梦之钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/19-dream-nail.mp4) · [点燃灯炉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/21-summoning.mp4) · [苍绿之径收焰](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/23-grimmkin.mp4) · [首次磨钉](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/25-first-sharpening.mp4)
 <!-- end-current -->
 
 ## 起点
