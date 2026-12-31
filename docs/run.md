@@ -645,3 +645,77 @@
 | 交战时凝聚 | 收集提示 | 护符第一格 |
 | --- | --- | --- |
 | ![凝聚](../screenshots/292-heal.jpg) | ![收集](../screenshots/293-flame-collected.jpg) | ![第一轮进度](../screenshots/294-one-of-three.jpg) |
+
+## 05:29–05:35　从王后驿站重返真菌荒地
+
+保存退出，再从第 4 槽的苍绿之径长椅出发，乘鹿角虫到王后驿站。顺着浮台上行，跳冲越过大厅的缺口，往右重走真菌荒地。
+
+| 驿站 | 真菌荒地入口 | 已打开的近路 |
+| --- | --- | --- |
+| ![上行](../screenshots/295-queen-ascent.jpg) | ![入口](../screenshots/296-upper-fungi.jpg) | ![近路](../screenshots/297-reverse-corridor.jpg) |
+
+过低顶通道时清掉真菌爬虫，靠凝聚补血。到竖井后两次下劈紫蘑菇，借反弹翻到上层，从塔底向右进入通往泪城的桥。
+
+| 反弹后的落点 | 井口 | 桥前通道 |
+| --- | --- | --- |
+| ![蘑菇](../screenshots/298-mushroom.jpg) | ![井口](../screenshots/299-high-ledge.jpg) | ![通道](../screenshots/300-city-path.jpg) |
+
+## 05:35–05:39　升桥，使用城市纹章
+
+从第一根立柱侧边滑下，冲过低顶，连续蹬墙，再贴地冲刺穿过上下两排尖刺。到中岛扳下第一杆。第二段先碰刺，随后又掉进酸池。第三次在两墙之间换边，翻过右上角的刺，走到第二杆前。
+
+| 上下夹刺 | 中岛前 | 第一杆 |
+| --- | --- | --- |
+| ![第一段](../screenshots/301-spikes.jpg) | ![中岛](../screenshots/302-pillar.jpg) | ![左桥](../screenshots/303-first-lever.jpg) |
+
+| 第二段失手 | 翻到右上 | 第二杆 |
+| --- | --- | --- |
+| ![失手](../screenshots/304-second-passage.jpg) | ![换墙](../screenshots/305-wall-jump.jpg) | ![右桥](../screenshots/306-second-lever.jpg) |
+
+[城市纹章和开门录像，31 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/24-city-crest.mp4)
+
+![在雕像前使用城市纹章](../screenshots/307-city-crest.jpg)
+
+进城后第一次被自爆怪打掉两格血，接着在地洞下方被冲锋的敌人击杀。游戏在城门内侧复位。第二次跳过长枪哨兵，在暗影左侧起跳施放复仇之魂，原来丢失的 20 吉欧回来了。冲过自爆怪后下井，解决虫子，凝聚恢复满血。
+
+| 城内 | 爆炸 | 本次死亡 |
+| --- | --- | --- |
+| ![城门后](../screenshots/308-inside.jpg) | ![爆炸](../screenshots/309-explosion.jpg) | ![死亡](../screenshots/310-hornhead.jpg) |
+
+| 施放复仇之魂 | 左上角显示收回 20 吉欧 |
+| --- | --- |
+| ![击中暗影](../screenshots/311-spirit.jpg) | ![收回](../screenshots/312-recovered.jpg) |
+
+## 05:40–05:44　泪城高梁和圣巢印章
+
+在奎若身旁的长椅休息。下一个房间的升降梯在顶层，进去上劈开动，下行中途向右跳冲，落在第一条横梁上。绕开哨兵，沿外墙平台往上。
+
+| 雨中长椅 | 第一条横梁 | 泪水之城 |
+| --- | --- | --- |
+| ![奎若](../screenshots/313-quirrel.jpg) | ![横梁](../screenshots/314-rain-beams.jpg) | ![泪城](../screenshots/315-city.jpg) |
+
+在上层遗体处拾到圣巢印章。往右跃过重型哨兵，从洞口落到遗物店这一层，打杆开闸。与里姆交易，卖出印章获得 450 吉欧，余额从 25 升到 475。
+
+| 最高处 | 获得印章 | 开闸 |
+| --- | --- | --- |
+| ![检查](../screenshots/316-rooftop.jpg) | ![印章](../screenshots/317-seal.jpg) | ![开闸](../screenshots/318-store-lever.jpg) |
+
+| 里姆 | 交易 |
+| --- | --- |
+| ![里姆](../screenshots/319-lemm.jpg) | ![450 吉欧](../screenshots/320-sale.jpg) |
+
+## 05:45–05:48　钉子匠初次磨钉
+
+从奎若身边的长椅重新出发，乘长梯到底，沿城西水面上的立柱向左。遇到飞虫和躯壳时一度只剩 2 格血，击退它们后用灵魂恢复。过最后几处断桥，从左边绕上铁匠铺。
+
+| 城西水面 | 西侧平台 |
+| --- | --- |
+| ![街道](../screenshots/321-west-street.jpg) | ![西侧](../screenshots/322-approach.jpg) |
+
+进店时有 485 吉欧。与钉子匠交谈，花费 250 吉欧，余 235。确认「改造完成」，骨钉基础伤害从 5 升到 9。只完成首次升级，尚未锻成纯粹骨钉。
+
+[首次磨钉对话和付款，33 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/25-first-sharpening.mp4)
+
+| 钉子匠 | 付款后 | 改造完成 |
+| --- | --- | --- |
+| ![铁匠](../screenshots/323-nailsmith.jpg) | ![付款后](../screenshots/324-payment.jpg) | ![确认](../screenshots/325-sharpened.jpg) |
