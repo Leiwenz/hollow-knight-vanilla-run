@@ -147,3 +147,23 @@
 | 地板塌陷前 | 下层补刀 | 城市纹章 | 宝箱 |
 | --- | --- | --- | --- |
 | ![砸地](../screenshots/066-falling-floor.jpg) | ![命中](../screenshots/067-last-stagger.jpg) | ![城市纹章](../screenshots/068-city-crest.jpg) | ![宝箱](../screenshots/069-reward.jpg) |
+
+## 02:44–02:45　再次学会复仇之魂
+
+离开宝箱区域时有 194 吉欧。回到祖先山丘，在长椅休息，听完蜗牛萨满的对话，跳向发光的法术。游戏再次显示「已吸收 复仇之魂」。
+
+| 长椅 | 对话后 | 吸收 | 法术提示 |
+| --- | --- | --- | --- |
+| ![长椅](../screenshots/070-shaman-bench.jpg) | ![光球](../screenshots/071-soul-orb.jpg) | ![吸收](../screenshots/072-absorb.jpg) | ![复仇之魂](../screenshots/073-spell.jpg) |
+
+## 02:47–02:49　长老巴德尔和灵魂捕手
+
+在右侧连放复仇之魂。灵魂用完后用骨钉打它吐出的小怪，等壳打开再施法。打完后去左侧收集灵魂捕手，向下打穿木板，回到萨满旁。
+
+[长老巴德尔实战录像，23 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/01-elder-baldur.mp4)由[窗口录制程序](../controller/recordclip.py)采集。960 × 540，每秒 20 帧，无声。采集 458 次，输出 460 帧，采样延迟时沿用同帧。片尾是暂停菜单。
+
+![灵魂捕手](../screenshots/074-catcher.jpg)
+
+在萨满左侧的长椅装备灵魂捕手。护符占两槽，剩余一槽，离开时有 266 吉欧。
+
+![装备后](../screenshots/075-equipped.jpg)
