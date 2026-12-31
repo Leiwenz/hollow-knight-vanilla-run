@@ -1,7 +1,7 @@
 from play import *
 def fight(what,term,low=None,photo=None):
     a=read();scene=a['scene']
-    if a['mode']!=1 or a['dead']:raise RuntimeError(status(a))
+    if a['mode'] not in (0,1) or a['dead']:raise RuntimeError(status(a))
     if what=='aspid':
         from aspid import Aspid
         assert scene=='Crossroads_08'
@@ -40,7 +40,7 @@ def fight(what,term,low=None,photo=None):
         return k
     try:
         if a['paused']:
-            run('p:68 240',None,False)
+            resume()
         control(f,term,scene=scene,breakhp=low if low is not None else 2,period=.029 if what=='fk' else .025,label=what)
     finally:pause(photo or what+'now')
 if __name__=='__main__':fight(sys.argv[1],float(sys.argv[2]),int(sys.argv[3]),sys.argv[4])

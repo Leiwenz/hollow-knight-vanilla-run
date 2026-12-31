@@ -40,7 +40,7 @@ def status(s):
     if s['stage']:v+=' '+s['stage']
     if s['enemies']: v+=' | '+' '.join(f"{e['name']}/{e['anim']}({e['x']:.1f},{e['y']:.1f})" for e in s['enemies'][:8])
     return v
-def run(script='',name=None,verbose=True,trace=False):
+def run(script='',name=None,verbose=True,trace=False,guard=False):
     a=read()
     if a['attached']!=True:raise RuntimeError('unavailable')
     if not script and not name:
@@ -53,6 +53,7 @@ def run(script='',name=None,verbose=True,trace=False):
     if name:seq=(seq+' photo').strip()
     duration=sum(int(w.split(':')[1]) for w in seq.split() if ':' in w)*.001
     uid=send(seq)
+    interrupted=False
     path=LOG/(uid+'.jsonl')
     t0=time.perf_counter()
     latest=-1
@@ -68,7 +69,28 @@ def run(script='',name=None,verbose=True,trace=False):
                 f.write(json.dumps(s,ensure_ascii=False,separators=(',',':'))+'\n')
                 if s['status']=='done':break
                 if s['status']=='error': raise ValueError(seq)
+                if guard and (s['hp']<a['hp'] or s['blue']<a['blue'] or s['dead'] or s['paused']):
+                    cancel=send('-:119')
+                    interrupted=True
+                    break
             time.sleep(.008)
+    if interrupted:
+        log('actions.jsonl',dict(id=uid,initial=tiny(a),seq=seq,final=tiny(s),frame=None,interrupted=True))
+        a=s
+        with (LOG/(cancel+'.jsonl')).open('w',encoding='utf8') as f:
+            while True:
+                if time.perf_counter()-t0>duration+5:raise TimeoutError('no release confirmation')
+                s=read()
+                if s['id']==cancel and s['v']!=latest:
+                    latest=s['v']
+                    f.write(json.dumps(s,ensure_ascii=False,separators=(',',':'))+'\n')
+                    if s['status']=='done':break
+                time.sleep(.006)
+        log('actions.jsonl',dict(id=cancel,initial=tiny(a),seq='-:119',final=tiny(s),frame=None))
+        if name:s=run('',name,False)
+        s['interrupted']=True
+        if verbose:print('released',status(s))
+        return s
     if name:
         while True:
             try:

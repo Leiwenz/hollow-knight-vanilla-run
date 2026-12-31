@@ -10,7 +10,8 @@ def resume():
     s=read()
     if s['paused']:
         if s['ui']!='ContinueButton':raise ValueError(status(s))
-        s=run("p:80 -:1250:move 50",None,False)
+        s=run("p:80 270",None,False)
+        if s['paused'] or s['game']!='PLAYING':raise RuntimeError(status(s))
     return s
 def pause(name=None):
     s=read()
@@ -42,11 +43,11 @@ def control(decide,timeout=8,*,scene=None,breakhp=2,period=.025,label="local",de
                 if s['hp']<=breakhp and s['hp']<init['hp']:why='low hp';break
                 k=decide(s,t)
                 if k is None:why='done';break
-                ticks+=1
                 if k!=key or t-press>.073:
                     if CMD.exists():time.sleep(.002);continue
                     rid=buttons(s,k)
                     key=k;press=t
+                ticks+=1
                 if detail and (ticks<=3 or ticks%6==0):print(round(t,2), s['x'],s['y'],s['vx'],s['vy'], k,[(e['name'], round(e['x'],2),e['anim']) for e in s['enemies'][:2]])
                 f.write(json.dumps(dict(state=s,intent=key,id=rid),ensure_ascii=False,separators=(',',':'))+'\n')
                 time.sleep(.003)
@@ -85,7 +86,7 @@ class Travel:
         return k
 def execute(plan,name=None,auto=True,detail=False):
     s=read()
-    if s['mode']!=1 or s['game'] not in ('PAUSED','PLAYING') or s['dead']:raise RuntimeError(status(s))
+    if s['mode'] not in (0,1) or s['game'] not in ('PAUSED','PLAYING') or s['dead']:raise RuntimeError(status(s))
     if s['paused']:s=resume()
     try:
         for word in plan.split():
