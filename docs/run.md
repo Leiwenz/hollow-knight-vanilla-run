@@ -501,3 +501,35 @@
 | 购买确认 | 物品栏与余额 |
 | --- | --- |
 | ![购买光蝇灯笼](../screenshots/227-buy-lantern.jpg) | ![73 吉欧](../screenshots/228-lantern.jpg) |
+
+## 04:55–05:00　进入水晶山峰
+
+从车站外竖井上去，清掉上层的飞虫，恢复满血。拾到 2 吉欧后，向右进入暗室。用光蝇灯笼照明，经过会掉落的石锥，交 50 吉欧开门，余额 25。跳过下方有水晶爬虫的缺口进入矿区。
+
+| 竖井上端 | 暗道 | 收费机 |
+| --- | --- | --- |
+| ![飞虫](../screenshots/229-crossroads-upper.jpg) | ![暗道](../screenshots/230-lit-tunnel.jpg) | ![50 吉欧](../screenshots/231-mine-toll.jpg) |
+
+过矿区第一段时受伤，跳过水晶爬虫后沿传送带向右。经过矿工上方时碰到顶刺，又受了一次伤。从右下门到长椅休息，恢复至 5 格血。
+
+| 过闸后 | 水晶山峰 | 逆向传送带 |
+| --- | --- | --- |
+| ![过闸](../screenshots/232-mine-open.jpg) | ![水晶山峰](../screenshots/233-crystal-peak.jpg) | ![传送带](../screenshots/234-conveyor.jpg) |
+
+| 下层岔路 | 顶刺 | 矿区长椅 |
+| --- | --- | --- |
+| ![岔路](../screenshots/235-crossed-belts.jpg) | ![顶刺](../screenshots/236-ceiling-spikes.jpg) | ![长椅](../screenshots/237-mines-bench.jpg) |
+
+## 05:00–05:04　水晶猎手与暗室
+
+从长椅往左上爬到顶，过两道门进暗室。第一趟在水晶猎手的射击下越过前半段，在中间窄柱起跳撞到低顶，掉进尖刺，复位后遭追击死亡。第二趟同时面对暗影与水晶猎手，剩 1 格血时用暂停菜单退出，重新从长椅出发。保留失败经过。
+
+[从长椅往上爬的实机录像，26 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/16-crystal-stairs.mp4)
+
+| 矿井上层 | 水晶猎手 | 暗室入口 |
+| --- | --- | --- |
+| ![矿井上层](../screenshots/238-upper-mines.jpg) | ![猎手](../screenshots/239-hunter.jpg) | ![暗室](../screenshots/240-dark-room.jpg) |
+
+| 第二趟的暗影 | 首次掉刺的窄柱 |
+| --- | --- |
+| ![暗影](../screenshots/241-crystal-shade.jpg) | ![窄柱](../screenshots/242-spikes.jpg) |
