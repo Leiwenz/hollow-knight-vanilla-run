@@ -2,7 +2,9 @@ from ctl import *
 def leap(worm,dest,hold):
     s=read()
     assert s['scene'] in ('Crossroads_13','Crossroads_42') and s['game']=='PLAYING' and s['ground'] and s['control'] and s['hp']>=2
-    assert s['x']<worm<dest and dest-s['x']<8.2
+    assert min(s['x'],dest)<worm<max(s['x'],dest) and abs(dest-s['x'])<8.25
+    direction=1 if dest>s['x'] else -1
+    key='r' if direction==1 else 'l'
     hp=s['hp'];beg=time.monotonic();late=False
     while time.monotonic()-beg<4:
         s=read()
@@ -13,8 +15,9 @@ def leap(worm,dest,hold):
             if e['h']<6 or e['y']<s['y']-1:break
         if not e and late:break
         time.sleep(.012)
-    if not late:raise RuntimeError('not observed')
-    s=run('rj:'+str(hold)+' r:735:x>'+str(round(dest-.29,2))+' -:1000:land 92')
+    else:raise RuntimeError('late retraction not observed')
+    cond=':x>' if direction==1 else ':x<'
+    s=run(key+'j:'+str(hold)+' '+key+':735'+cond+str(round(dest-.29*direction,2))+' -:1000:land 92',guard=True)
     return s['hp']==hp and abs(s['x']-dest)<.62 and s['ground']
 if __name__=='__main__':
     for arg in sys.argv[1:]:

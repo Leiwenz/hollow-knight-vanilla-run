@@ -265,3 +265,35 @@
 | 地面冲刺 | 跳冲上台 | 开路 |
 | --- | --- | --- |
 | ![冲刺](../screenshots/116-dash.jpg) | ![登台](../screenshots/117-dash-jump.jpg) | ![木板](../screenshots/118-shortcut.jpg) |
+
+## 03:20–03:21　返回十字路
+
+从苍绿之径鹿角站选择遗忘十字路，回站后坐椅，往右到竖井底部。沿来路反走，在横向伸缩虫缩回时走下台沿并冲刺，然后向左逐个跳过两只竖直伸缩虫。
+
+| 车站路线 | 回到十字路 | 过伸缩虫前 |
+| --- | --- | --- |
+| ![车站菜单](../screenshots/119-travel.jpg) | ![十字路](../screenshots/120-crossroads.jpg) | ![伸缩虫](../screenshots/121-crossing.jpg) |
+
+## 03:22–03:24　真菌荒地
+
+回到阿司匹德房间后走左下出口，利用蛾翼披风从右侧边沿跳冲到左侧高台。沿竖井进入真菌荒地，往右下绕过飞行蘑菇，越过酸池后从右侧进入食腿者房间。在虫壳长椅休息时有 5 格血、60 灵魂、281 吉欧。
+
+| 助跑前 | 抵达 | 竖井 | 酸池 |
+| --- | --- | --- | --- |
+| ![缺口](../screenshots/122-dash-gap.jpg) | ![蘑菇](../screenshots/123-fungal-wastes.jpg) | ![真菌荒地](../screenshots/124-fungal-sign.jpg) | ![酸池](../screenshots/125-acid-pool.jpg) |
+
+![食腿者旁的长椅](../screenshots/126-leg-eater.jpg)
+
+## 03:24–03:28　冲刺和紫菇连跳
+
+从食腿者房间出来后，上方有一块低悬台，第一次长跳碰到台底，落进酸池。回到边沿后改用短跳接冲刺穿过缺口。继续下行，越过滚菇和追踪孢子。
+
+| 短跳过池 | 滚菇 | 尾迹 | 追踪孢子 |
+| --- | --- | --- | --- |
+| ![落地](../screenshots/127-short-jump.jpg) | ![滚菇](../screenshots/128-roller.jpg) | ![越过](../screenshots/129-trail.jpg) | ![躲避](../screenshots/130-projectile.jpg) |
+
+两段紫蘑菇都在第一次尝试时成功。第一段 [连续下劈四次](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/07-purple-mushrooms.mp4)，第二段在酸池上方[下劈两次](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/08-purple-acid.mp4)。两段落台时都还有 2 格血。程序逐次判断下落速度，检测到向上反弹才转向下一朵菇。[按键决策](../controller/mushroom/__init__.py)和[实战调用](../controller/caprun.py)均已保留。
+
+| 起点 | 四次反弹落台 | 酸池另一侧 |
+| --- | --- | --- |
+| ![紫菇](../screenshots/131-caps.jpg) | ![落台](../screenshots/132-four-bounces.jpg) | ![过酸](../screenshots/133-two-bounces.jpg) |
