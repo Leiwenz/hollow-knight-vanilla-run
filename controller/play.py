@@ -16,6 +16,10 @@ def pause(name=None):
     s=read()
     if not s['paused'] and s['game']=='PLAYING' and not s['dead'] and not s['bench']:
         s=run("p:85 285",name,False)
+        if not s["paused"] and s["game"]=="PLAYING" and not s["bench"] and not s["dead"]:
+            s=run("p:85 330",name,False)
+        if not s["paused"] and s["game"]=="PLAYING" and not s["bench"] and not s["dead"]:
+            s=run("p:88 320",name,False)
     elif name:s=run('',name,False)
     print(status(s));return s
 def control(decide,timeout=8,*,scene=None,breakhp=2,period=.025,label="local",detail=False):
