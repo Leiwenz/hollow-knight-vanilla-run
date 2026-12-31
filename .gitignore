@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.pdb
+*.bin
+*.dat
+*.bak*
+*.zip
+*.log
+.env*
+bin/
+obj/
+private/
+.vs/

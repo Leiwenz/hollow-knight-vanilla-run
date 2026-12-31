@@ -1,0 +1,37 @@
+{
+  "all_manifest_files_match": true,
+  "app_id": 367520,
+  "checked_utc": "2026-12-31T17:22:09+00:00",
+  "depot_id": 367521,
+  "extra_bytes": 41843152,
+  "extra_counts_by_category": {
+    "alternate_assembly": 1,
+    "game_settings": 1,
+    "managed_docs": 3,
+    "mod_support_libraries": 5,
+    "mods_directory": 98
+  },
+  "extra_files": 108,
+  "game": "Hollow Knight",
+  "local_manifest_sha1": "c47e27996ea41370a8489d2e70e806bbfda6addb",
+  "manifest_id": "257781644874438846",
+  "mismatched": 0,
+  "missing": 0,
+  "official_bytes": 5231995691,
+  "official_files": 1785,
+  "scope": "Local cached Steam manifest comparison only. Extra files are present if extra_files > 0. Runtime module loading, save history and achievements are not verified.",
+  "selected_matching_sha1": {
+    "Assembly-CSharp-firstpass.dll": "f5352c5a8dce57baaed4c03626c51979eb35111c",
+    "Assembly-CSharp.dll": "a8d33a6c5fc2934ee51cc1184e6d9574582e479f",
+    "UnityPlayer.dll": "6d1d824936f145fefaf6ffe077f6552d39d50719",
+    "globalgamemanagers": "f426ff528002b586c0a04fda098e1b99d52a28b3",
+    "hollow_knight.exe": "93434bae8c23d93a287a2e1ecced3537f2a3d4bc",
+    "steam_api64.dll": "20e6879434cb715e59eed7d4dd8c2cd749ac10e0"
+  },
+  "size_and_sha1_matched": 1785,
+  "steam_build": "22529139",
+  "versions_from_globalgamemanagers": {
+    "game": "1.5.12620",
+    "unity": "6000.0.61f1"
+  }
+}

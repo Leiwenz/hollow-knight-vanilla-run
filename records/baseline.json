@@ -1,0 +1,387 @@
+{
+  "appid": 367520,
+  "sampled_at": "2027-01-01T01:21:54+08:00",
+  "pending": 0,
+  "achieved": 58,
+  "total": 63,
+  "achievements": [
+    {
+      "id": "CHARMED",
+      "zh": "着迷",
+      "en": "Charmed",
+      "achieved": true
+    },
+    {
+      "id": "ENCHANTED",
+      "zh": "附魔",
+      "en": "Enchanted",
+      "achieved": true
+    },
+    {
+      "id": "BLESSED",
+      "zh": "赐福",
+      "en": "Blessed",
+      "achieved": true
+    },
+    {
+      "id": "PROTECTED",
+      "zh": "防护",
+      "en": "Protected",
+      "achieved": true
+    },
+    {
+      "id": "MASKED",
+      "zh": "蒙面",
+      "en": "Masked",
+      "achieved": true
+    },
+    {
+      "id": "SOULFUL",
+      "zh": "灵魂",
+      "en": "Soulful",
+      "achieved": true
+    },
+    {
+      "id": "WORLDSOUL",
+      "zh": "世界之魂",
+      "en": "Worldsoul",
+      "achieved": true
+    },
+    {
+      "id": "FK_DEFEAT",
+      "zh": "虚假",
+      "en": "Falsehood",
+      "achieved": true
+    },
+    {
+      "id": "DREAM_FK",
+      "zh": "强壮",
+      "en": "Strength",
+      "achieved": true
+    },
+    {
+      "id": "HORNET_1",
+      "zh": "决心测验",
+      "en": "Test of Resolve",
+      "achieved": true
+    },
+    {
+      "id": "HORNET_2",
+      "zh": "决心证明",
+      "en": "Proof of Resolve",
+      "achieved": true
+    },
+    {
+      "id": "SOUL_MASTER_DEFEAT",
+      "zh": "照明",
+      "en": "Illumination",
+      "achieved": true
+    },
+    {
+      "id": "BROKEN_VESSEL",
+      "zh": "释放",
+      "en": "Release",
+      "achieved": true
+    },
+    {
+      "id": "DREAM_BROKEN_VESSEL",
+      "zh": "和平",
+      "en": "Peace",
+      "achieved": true
+    },
+    {
+      "id": "DUNG_DEFENDER",
+      "zh": "荣耀",
+      "en": "Honour",
+      "achieved": true
+    },
+    {
+      "id": "MANTIS_LORDS",
+      "zh": "尊重",
+      "en": "Respect",
+      "achieved": true
+    },
+    {
+      "id": "COLLECTOR",
+      "zh": "痴迷",
+      "en": "Obsession",
+      "achieved": true
+    },
+    {
+      "id": "ZOTE",
+      "zh": "恩怨",
+      "en": "Rivalry",
+      "achieved": true
+    },
+    {
+      "id": "ATTUNEMENT",
+      "zh": "调和",
+      "en": "Attunement",
+      "achieved": true
+    },
+    {
+      "id": "AWAKENING",
+      "zh": "觉醒",
+      "en": "Awakening",
+      "achieved": true
+    },
+    {
+      "id": "ASCENSION",
+      "zh": "升天",
+      "en": "Ascension",
+      "achieved": true
+    },
+    {
+      "id": "GRUBFRIEND",
+      "zh": "幼虫之友",
+      "en": "Grubfriend",
+      "achieved": true
+    },
+    {
+      "id": "METAMORPHOSIS",
+      "zh": "蜕变",
+      "en": "Metamorphosis",
+      "achieved": true
+    },
+    {
+      "id": "NEGLECT",
+      "zh": "忽略",
+      "en": "Neglect",
+      "achieved": false
+    },
+    {
+      "id": "NAILSMITH_KILL",
+      "zh": "纯粹",
+      "en": "Purity",
+      "achieved": true
+    },
+    {
+      "id": "NAILSMITH_SPARE",
+      "zh": "幸福的夫妇",
+      "en": "Happy Couple",
+      "achieved": false
+    },
+    {
+      "id": "QUIRREL_EPILOGUE",
+      "zh": "见证",
+      "en": "Witness",
+      "achieved": true
+    },
+    {
+      "id": "MOURNER",
+      "zh": "慰藉",
+      "en": "Solace",
+      "achieved": true
+    },
+    {
+      "id": "TRAITOR_LORD",
+      "zh": "处决",
+      "en": "Execution",
+      "achieved": true
+    },
+    {
+      "id": "STAG_STATION_HALF",
+      "zh": "连接",
+      "en": "Connection",
+      "achieved": true
+    },
+    {
+      "id": "STAG_STATION_ALL",
+      "zh": "希望",
+      "en": "Hope",
+      "achieved": true
+    },
+    {
+      "id": "TEACHER",
+      "zh": "教师",
+      "en": "Teacher",
+      "achieved": true
+    },
+    {
+      "id": "WATCHER",
+      "zh": "守望者",
+      "en": "Watcher",
+      "achieved": true
+    },
+    {
+      "id": "BEAST",
+      "zh": "野兽",
+      "en": "Beast",
+      "achieved": true
+    },
+    {
+      "id": "MAP",
+      "zh": "制图师",
+      "en": "Cartographer",
+      "achieved": true
+    },
+    {
+      "id": "COLOSSEUM_1",
+      "zh": "勇士",
+      "en": "Warrior",
+      "achieved": true
+    },
+    {
+      "id": "COLOSSEUM_2",
+      "zh": "征服者",
+      "en": "Conqueror",
+      "achieved": true
+    },
+    {
+      "id": "COLOSSEUM_3",
+      "zh": "愚人",
+      "en": "Fool",
+      "achieved": true
+    },
+    {
+      "id": "ENDING_A",
+      "zh": "空洞骑士",
+      "en": "The Hollow Knight",
+      "achieved": true
+    },
+    {
+      "id": "ENDING_B",
+      "zh": "封印的同胞",
+      "en": "Sealed Siblings",
+      "achieved": true
+    },
+    {
+      "id": "ENDING_C",
+      "zh": "不再有梦",
+      "en": "Dream No More",
+      "achieved": true
+    },
+    {
+      "id": "VOID",
+      "zh": "虚空",
+      "en": "Void",
+      "achieved": true
+    },
+    {
+      "id": "SPEEDRUN_1",
+      "zh": "速通 1",
+      "en": "Speedrun 1",
+      "achieved": true
+    },
+    {
+      "id": "SPEEDRUN_2",
+      "zh": "速通 2",
+      "en": "Speedrun 2",
+      "achieved": true
+    },
+    {
+      "id": "COMPLETION",
+      "zh": "完成",
+      "en": "Completion",
+      "achieved": true
+    },
+    {
+      "id": "SPEED_COMPLETION",
+      "zh": "快速完成",
+      "en": "Speed Completion",
+      "achieved": false
+    },
+    {
+      "id": "STEELSOUL",
+      "zh": "钢铁之魂",
+      "en": "Steel Soul",
+      "achieved": true
+    },
+    {
+      "id": "STEELSOUL_COMPLETION",
+      "zh": "钢铁之心",
+      "en": "Steel Heart",
+      "achieved": false
+    },
+    {
+      "id": "HUNTER_1",
+      "zh": "敏锐的猎人",
+      "en": "Keen Hunter",
+      "achieved": true
+    },
+    {
+      "id": "HUNTER_2",
+      "zh": "真正的猎人",
+      "en": "True Hunter",
+      "achieved": true
+    },
+    {
+      "id": "MR_MUSHROOM",
+      "zh": "时代的终结",
+      "en": "Passing of the Age",
+      "achieved": true
+    },
+    {
+      "id": "DREAM_SOUL_MASTER_DEFEAT",
+      "zh": "死亡",
+      "en": "Mortality",
+      "achieved": true
+    },
+    {
+      "id": "WHITE_DEFENDER",
+      "zh": "记忆",
+      "en": "Memory",
+      "achieved": true
+    },
+    {
+      "id": "GREY_PRINCE",
+      "zh": "黑色浪漫",
+      "en": "Dark Romance",
+      "achieved": true
+    },
+    {
+      "id": "GRIMM",
+      "zh": "盛大演出",
+      "en": "Grand Performance",
+      "achieved": true
+    },
+    {
+      "id": "NIGHTMARE_GRIMM",
+      "zh": "仪式",
+      "en": "Ritual",
+      "achieved": true
+    },
+    {
+      "id": "BANISHMENT",
+      "zh": "驱逐",
+      "en": "Banishment",
+      "achieved": false
+    },
+    {
+      "id": "PANTHEON1",
+      "zh": "兄弟",
+      "en": "Brotherhood",
+      "achieved": true
+    },
+    {
+      "id": "PANTHEON2",
+      "zh": "灵感",
+      "en": "Inspiration",
+      "achieved": true
+    },
+    {
+      "id": "PANTHEON3",
+      "zh": "专注",
+      "en": "Focus",
+      "achieved": true
+    },
+    {
+      "id": "PANTHEON4",
+      "zh": "灵魂与阴影",
+      "en": "Soul & Shade",
+      "achieved": true
+    },
+    {
+      "id": "ENDINGD",
+      "zh": "拥抱虚空",
+      "en": "Embrace the Void",
+      "achieved": true
+    },
+    {
+      "id": "COMPLETIONGG",
+      "zh": "纯粹完成",
+      "en": "Pure Completion",
+      "achieved": true
+    }
+  ]
+}

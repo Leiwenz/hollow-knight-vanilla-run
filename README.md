@@ -1,0 +1,40 @@
+# 空洞骑士一代 · 钢魂实战记录
+
+Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用编号 `367520`，版本 `1.5.12620`。目标为 [Steam 全部 63 项成就](https://steamcommunity.com/achievements/367520?l=schinese)。
+
+[查看 63 项中英成就清单](docs/achievements.md)
+
+## 起点
+
+北京时间 2027 年 1 月 1 日，启动前与游戏收到 Steam 统计后的两次本机记录均为 **58 / 63**，待提交的变更为零。已有 58 项不计作本次成果。计划从空白的第 4 槽开始，保留前 3 槽及其历史文件。
+
+| 待完成 | 本次目标 |
+| --- | --- |
+| 忽略 · Neglect | 不救左特，取得螳螂爪后回去敲击他的头壳 |
+| 幸福的夫妇 · Happy Couple | 锻成纯粹骨钉后放过钉子匠，在席奥的小屋与他交谈 |
+| 驱逐 · Banishment | 击败团长后帮助布鲁姆破坏灯炉 |
+| 快速完成 · Speed Completion | 游戏计时少于 20 小时并以至少 100% 的完成度通关 |
+| 钢铁之心 · Steel Heart | 钢魂模式至少 100% 完成度通关 |
+
+## 过程与核验
+
+- [启动前统计](records/baseline.json)和[最近统计](records/latest.json)仅记录客户端可复查的状态。成就依靠游戏自身判定。
+- [文件清单核验](records/vanilla.json)显示官方 1,785 个文件的大小和 SHA-1 均匹配。目录中另有 108 个清单外文件，含旧模组残留。文件核验无法证明历史存档来源或运行时加载情况。
+- 本次由程序操作角色，会公开控制器的边界、输入和实战结果。禁用修改存档、修改角色或敌人能力、跳转场景、解锁指令、回滚钢魂死亡等做法。未经核实的路线只列为计划。
+- 游戏截图只展示本次操作。仓库不收录存档、Steam 账户标识、原始客户端日志、游戏安装文件或第三方插件二进制。
+
+| 原版启动 | 选档确认 |
+| --- | --- |
+| ![一代主界面](screenshots/001-title.png) | ![第 4 槽为空](screenshots/002-slots.png) |
+
+## 本地复查
+
+在 Windows 安装 Python 3.11 及以上版本后，以下命令从本机缓存读取结果。输出不含账号或历史解锁时间。
+
+```powershell
+python -B -X utf8 tools/snapshot.py
+python -B -m unittest discover -s tools
+python -B tools/verify_vanilla.py --steamapps "<SteamLibrary>/steamapps" --depotcache "<Steam>/depotcache"
+```
+
+游戏名称及截图相关权利归 Team Cherry 等各自权利人所有。
