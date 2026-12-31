@@ -755,3 +755,40 @@
 | 开通升降梯 | 右上出口 | 第二部升降梯 |
 | --- | --- | --- |
 | ![开闸](../screenshots/339-open-shaft.jpg) | ![出口](../screenshots/340-upper-route.jpg) | ![升降梯](../screenshots/341-second-lift.jpg) |
+
+## 06:10–06:17　泪城封门战
+
+这一次选下层街道，从遗物店近路回到塔里，利用刚打开的顶层闸门进入第二部电梯。升至顶层，往左进入封门战，开战时 3 格血。
+
+| 顶层 | 重型哨兵 | 起跳躲冲锋 |
+| --- | --- | --- |
+| ![电梯顶层](../screenshots/342-upper-floor.jpg) | ![重兵](../screenshots/343-heavy.jpg) | ![躲避](../screenshots/344-leap.jpg) |
+
+第一波用骨钉和复仇之魂打倒重兵。第二波地面和飞行哨兵一起来，血量掉到一格。打倒地面哨兵后，短跳挥刀补到 33 灵魂，用复仇之魂解决最后一只。两侧闸门开启。
+
+| 第一波结束 | 施法收尾 | 走出左闸 |
+| --- | --- | --- |
+| ![重兵倒下](../screenshots/345-wave-one.jpg) | ![末击](../screenshots/346-last-spell.jpg) | ![闸门开启](../screenshots/347-gate-up.jpg) |
+
+登上左侧竖井，付 150 吉欧开通制图师旁的长椅，回满血，余额 175。
+
+| 收费机 | 长椅 |
+| --- | --- |
+| ![150 吉欧](../screenshots/348-toll.jpg) | ![长椅](../screenshots/349-rested.jpg) |
+
+## 06:17–06:22　城市仓库的第二团火焰
+
+从制图师身旁的长椅继续向上，沿升降机和断开的平台攀到仓库。格林之子飞向红色火焰，第二个格林亲族出现。
+
+| 开关 | 攀登 | 出口 |
+| --- | --- | --- |
+| ![开关](../screenshots/350-lower-switch.jpg) | ![平台](../screenshots/351-platforms.jpg) | ![上层](../screenshots/352-rooftop.jpg) |
+
+在窄台上等它俯冲，跳起向下挥钉。战斗中途检查过一次，护符页当时仍只有一团。继续迎击，直到“火焰已收集”提示出现，再次打开护符页确认两团都亮了。用剩下的灵魂回了两格血，越过钉顶，到城市仓库站的长椅休息。余额 175 吉欧。
+
+| 靠近 | 交战 | 收集提示 |
+| --- | --- | --- |
+| ![靠近](../screenshots/353-second-marker.jpg) | ![格林亲族](../screenshots/354-fire.jpg) | ![火焰已收集](../screenshots/355-collected.jpg) |
+| ![两团火焰](../screenshots/356-two-of-three.jpg) | ![越过尖刺](../screenshots/357-over-spikes.jpg) | ![城市仓库](../screenshots/358-storerooms-bench.jpg) |
+
+[交战片段](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/26-storerooms.mp4) · [最后一击、收集提示与护符页](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/27-flame-two.mp4)
