@@ -1,0 +1,636 @@
+[
+  {
+    "chapter": "01　长老巴德尔",
+    "file": "01-elder-baldur.mp4",
+    "sha256": "ff047c371765dbdef251b57bea867d07920df33f779d35aa9c64d3902010515c",
+    "frames": 460,
+    "keep": [
+      [
+        1,
+        304
+      ]
+    ],
+    "started_at": "2027-01-01T02:47:50.834+08:00",
+    "output_start": 0
+  },
+  {
+    "chapter": "02　初入苍绿之径",
+    "file": "02-greenpath.mp4",
+    "sha256": "983edbb6b6619680e0fd20034345784e8e6e6acf06a9a054f04cac4ab3aa1c07",
+    "frames": 320,
+    "keep": [
+      [
+        0,
+        277
+      ]
+    ],
+    "started_at": "2027-01-01T02:51:59.082+08:00",
+    "output_start": 303
+  },
+  {
+    "chapter": "03　苔藓骑士",
+    "file": "03-moss-knight.mp4",
+    "sha256": "be34232da3d5db629a4656d1502161bba381618a18285a140d779871a074cba3",
+    "frames": 360,
+    "keep": [
+      [
+        4,
+        25
+      ],
+      [
+        139,
+        156
+      ],
+      [
+        246,
+        307
+      ]
+    ],
+    "started_at": "2027-01-01T03:08:45.642+08:00",
+    "output_start": 580
+  },
+  {
+    "chapter": "03　苔藓骑士",
+    "file": "03-moss-battle.mp4",
+    "sha256": "d23925d455f4995580ab42720b50df2bde2a8c2fc10046c1fab3ede3c6cf3603",
+    "frames": 380,
+    "keep": [
+      [
+        5,
+        142
+      ],
+      [
+        272,
+        287
+      ],
+      [
+        317,
+        380
+      ]
+    ],
+    "started_at": "2027-01-01T03:09:31.640+08:00",
+    "output_start": 679
+  },
+  {
+    "chapter": "04　第一次经过左特",
+    "file": "03-zote-pass.mp4",
+    "sha256": "5b83dadeb1c44b5b15450486384cf2f2cff7aa7c85628aa299f696391d8a987a",
+    "frames": 340,
+    "keep": [
+      [
+        5,
+        284
+      ]
+    ],
+    "started_at": "2027-01-01T03:11:06.803+08:00",
+    "output_start": 894
+  },
+  {
+    "chapter": "05　大黄蜂与蛾翼披风",
+    "file": "04-hornet-first.mp4",
+    "sha256": "8ec95da1005781111c56ce94136850160c176ef6eb0fb30fb088cb57cea61cbd",
+    "frames": 720,
+    "keep": [
+      [
+        12,
+        720
+      ]
+    ],
+    "started_at": "2027-01-01T03:14:40.787+08:00",
+    "output_start": 1173
+  },
+  {
+    "chapter": "05　大黄蜂与蛾翼披风",
+    "file": "05-hornet-second.mp4",
+    "sha256": "660aa92ce54420e33a7507d7acf99e11bf571d6c3592e7185fd224041b1ee65a",
+    "frames": 840,
+    "keep": [
+      [
+        6,
+        471
+      ],
+      [
+        692,
+        726
+      ]
+    ],
+    "started_at": "2027-01-01T03:15:23.245+08:00",
+    "output_start": 1881
+  },
+  {
+    "chapter": "05　大黄蜂与蛾翼披风",
+    "file": "06-hornet-third.mp4",
+    "sha256": "d695f4f743cc2a5dc06fdebef897470ea2fba9201e026f5a81ace3d1f6f2b5a2",
+    "frames": 660,
+    "keep": [
+      [
+        5,
+        86
+      ],
+      [
+        334,
+        347
+      ],
+      [
+        457,
+        660
+      ]
+    ],
+    "started_at": "2027-01-01T03:16:05.133+08:00",
+    "output_start": 2380
+  },
+  {
+    "chapter": "06　真菌荒地与酸池",
+    "file": "07-purple-mushrooms.mp4",
+    "sha256": "48b547dede1b64749577f17d46ed168e07a3d70ea86bc1c7006b1fee791092dd",
+    "frames": 140,
+    "keep": [
+      [
+        5,
+        102
+      ]
+    ],
+    "started_at": "2027-01-01T03:27:56.580+08:00",
+    "output_start": 2677
+  },
+  {
+    "chapter": "06　真菌荒地与酸池",
+    "file": "08-purple-acid.mp4",
+    "sha256": "ff30c25807aaed9a4a8a0de3bd0684b3c5940dcb5821060a08cf03310d2e9787",
+    "frames": 100,
+    "keep": [
+      [
+        6,
+        67
+      ]
+    ],
+    "started_at": "2027-01-01T03:28:11.039+08:00",
+    "output_start": 2774
+  },
+  {
+    "chapter": "07　螳螂爪与蹬墙",
+    "file": "09-mantis-claw.mp4",
+    "sha256": "0227ffebdf2870d70252daa360b5a4489bd664a325ffdfac0699c4794b3e7f0a",
+    "frames": 660,
+    "keep": [
+      [
+        47,
+        240
+      ],
+      [
+        316,
+        470
+      ],
+      [
+        522,
+        544
+      ]
+    ],
+    "started_at": "2027-01-01T03:53:10.434+08:00",
+    "output_start": 2835
+  },
+  {
+    "chapter": "08　紫菇与冲刺",
+    "file": "10-fungal-ascent.mp4",
+    "sha256": "d9bf626f4e2cf504346ee493242f0b3e5786fb6b5db65854d5f1474572a58f26",
+    "frames": 260,
+    "keep": [
+      [
+        57,
+        119
+      ],
+      [
+        232,
+        260
+      ]
+    ],
+    "started_at": "2027-01-01T04:02:00.813+08:00",
+    "output_start": 3204
+  },
+  {
+    "chapter": "08　紫菇与冲刺",
+    "file": "11-fungal-ascent-dash.mp4",
+    "sha256": "c71778040a2bf9153cf566901778e23b68392ee25c84dfe2142f315c718066e1",
+    "frames": 200,
+    "keep": [
+      [
+        85,
+        151
+      ]
+    ],
+    "started_at": "2027-01-01T04:02:40.582+08:00",
+    "output_start": 3294
+  },
+  {
+    "chapter": "09　击飞左特的头壳 · 忽略",
+    "file": "12-neglect.mp4",
+    "sha256": "edd28f84860de62e71d8a3923edb37bb3e6ee921061803915c603195690b2bfb",
+    "frames": 280,
+    "keep": [
+      [
+        83,
+        84
+      ],
+      [
+        85,
+        135
+      ]
+    ],
+    "started_at": "2027-01-01T04:11:27.639+08:00",
+    "output_start": 3360
+  },
+  {
+    "chapter": "10　格鲁兹之母",
+    "file": "13-gruz-mother.mp4",
+    "sha256": "d1287ff723bb1dbf7ac899aca90826fbed90ce99ffdb4e5e485e5b0b07630063",
+    "frames": 1300,
+    "keep": [
+      [
+        74,
+        99
+      ],
+      [
+        227,
+        254
+      ],
+      [
+        358,
+        395
+      ],
+      [
+        503,
+        538
+      ],
+      [
+        650,
+        676
+      ],
+      [
+        788,
+        794
+      ],
+      [
+        921,
+        939
+      ],
+      [
+        1066,
+        1091
+      ],
+      [
+        1208,
+        1219
+      ]
+    ],
+    "started_at": "2027-01-01T04:15:39.397+08:00",
+    "output_start": 3411
+  },
+  {
+    "chapter": "10　格鲁兹之母",
+    "file": "14-gruz-mother.mp4",
+    "sha256": "9cb4dceb22e9c45705d3bb4324cceb74ff7c23e248e0c38390e985d0c93328d8",
+    "frames": 1560,
+    "keep": [
+      [
+        66,
+        85
+      ],
+      [
+        207,
+        224
+      ],
+      [
+        331,
+        353
+      ],
+      [
+        457,
+        469
+      ],
+      [
+        640,
+        647
+      ],
+      [
+        823,
+        865
+      ],
+      [
+        977,
+        988
+      ],
+      [
+        1097,
+        1114
+      ],
+      [
+        1233,
+        1240
+      ],
+      [
+        1348,
+        1359
+      ],
+      [
+        1469,
+        1486
+      ]
+    ],
+    "started_at": "2027-01-01T04:16:58.617+08:00",
+    "output_start": 3621
+  },
+  {
+    "chapter": "11　遗忘十字路 · 车站与守卫",
+    "file": "15-husk-guard.mp4",
+    "sha256": "b9145a99f65aa6fbad9a971a19884b27c80a644fe2d52568fc305374fafd8d6a",
+    "frames": 960,
+    "keep": [
+      [
+        0,
+        266
+      ],
+      [
+        282,
+        479
+      ],
+      [
+        495,
+        960
+      ]
+    ],
+    "started_at": "2027-01-01T04:27:52.710+08:00",
+    "output_start": 3803
+  },
+  {
+    "chapter": "12　水晶山峰 · 矿井攀爬",
+    "file": "16-crystal-stairs.mp4",
+    "sha256": "359509f2e9b9679ec7630e77d8764bad244b94f27aaa7d7bc4b2ce90da6c4191",
+    "frames": 520,
+    "keep": [
+      [
+        0,
+        366
+      ]
+    ],
+    "started_at": "2027-01-01T04:59:45.566+08:00",
+    "output_start": 4731
+  },
+  {
+    "chapter": "13　水晶猎手与受伤复位",
+    "file": "17-crystal-hunters.mp4",
+    "sha256": "374235141a4d31e2c963ba74acc48a5e00da6978cc498356f2249b26c1b361ba",
+    "frames": 460,
+    "keep": [
+      [
+        0,
+        238
+      ],
+      [
+        333,
+        384
+      ]
+    ],
+    "started_at": "2027-01-01T05:07:40.140+08:00",
+    "output_start": 5097
+  },
+  {
+    "chapter": "14　梦境平台 · 连续三十五跳",
+    "file": "18-dream-platforms.mp4",
+    "sha256": "4c4ad02b659c3a44449184009b92e6bc7ad45020126c77ab3f234372ca37904c",
+    "frames": 1080,
+    "keep": [
+      [
+        0,
+        1080
+      ]
+    ],
+    "started_at": "2027-01-01T05:09:32.738+08:00",
+    "output_start": 5386
+  },
+  {
+    "chapter": "15　取得梦之钉",
+    "file": "19-dream-nail.mp4",
+    "sha256": "2225c329fd701c9933e2c60321211bcc8236df2909ee56a65ee214d90e79da04",
+    "frames": 620,
+    "keep": [
+      [
+        0,
+        164
+      ],
+      [
+        215,
+        511
+      ],
+      [
+        547,
+        581
+      ]
+    ],
+    "started_at": "2027-01-01T05:10:44.243+08:00",
+    "output_start": 6466
+  },
+  {
+    "chapter": "16　呼啸悬崖 · 唤醒与点灯",
+    "file": "20-troupe-lantern.mp4",
+    "sha256": "c5ba1f2afb34706a8598353e33679a053201e6f4300b9b04d71eaf5347e90672",
+    "frames": 820,
+    "keep": [
+      [
+        0,
+        130
+      ],
+      [
+        186,
+        347
+      ],
+      [
+        391,
+        513
+      ],
+      [
+        562,
+        653
+      ],
+      [
+        716,
+        820
+      ]
+    ],
+    "started_at": "2027-01-01T05:19:17.003+08:00",
+    "output_start": 6960
+  },
+  {
+    "chapter": "16　呼啸悬崖 · 唤醒与点灯",
+    "file": "21-summoning.mp4",
+    "sha256": "f42636bc75317c47554fb8d4f7e2e3a9137c8a8222b45f123125387ad4c19352",
+    "frames": 480,
+    "keep": [
+      [
+        0,
+        367
+      ]
+    ],
+    "started_at": "2027-01-01T05:20:00.503+08:00",
+    "output_start": 7568
+  },
+  {
+    "chapter": "17　苍绿之径 · 第一团火焰",
+    "file": "22-green-fire.mp4",
+    "sha256": "eafd80a1b4ac92847f7ddd05625507ed4dbcf3ca5f58cacc07d57ee17d2b1a7f",
+    "frames": 520,
+    "keep": [
+      [
+        4,
+        484
+      ]
+    ],
+    "started_at": "2027-01-01T05:26:53.977+08:00",
+    "output_start": 7935
+  },
+  {
+    "chapter": "17　苍绿之径 · 第一团火焰",
+    "file": "23-grimmkin.mp4",
+    "sha256": "527521875c0f55bbc4c1eb19fd1d1503f08c1a2c16a332f70d4615c8a8e51eb0",
+    "frames": 580,
+    "keep": [
+      [
+        5,
+        117
+      ],
+      [
+        254,
+        354
+      ],
+      [
+        529,
+        554
+      ]
+    ],
+    "started_at": "2027-01-01T05:28:37.771+08:00",
+    "output_start": 8415
+  },
+  {
+    "chapter": "18　使用城市纹章进入泪水之城",
+    "file": "24-city-crest.mp4",
+    "sha256": "5f98168a35ca04b54bbba98c9ede87d1fcc881a8904616800e407675be753513",
+    "frames": 620,
+    "keep": [
+      [
+        38,
+        88
+      ],
+      [
+        216,
+        464
+      ],
+      [
+        535,
+        620
+      ]
+    ],
+    "started_at": "2027-01-01T05:37:15.790+08:00",
+    "output_start": 8652
+  },
+  {
+    "chapter": "19　第一次磨钉",
+    "file": "25-first-sharpening.mp4",
+    "sha256": "048327b97f7b5ca10367a44a21fb82989b2a690533790e3241ee36dcdc0762d0",
+    "frames": 660,
+    "keep": [
+      [
+        0,
+        141
+      ],
+      [
+        236,
+        381
+      ],
+      [
+        491,
+        660
+      ]
+    ],
+    "started_at": "2027-01-01T05:47:35.243+08:00",
+    "output_start": 9035
+  },
+  {
+    "chapter": "20　城市仓库 · 第二团火焰",
+    "file": "26-storerooms.mp4",
+    "sha256": "772c99a9987f8ad38eed01e3dd635dc7655763375325e7134e64a4a217450b10",
+    "frames": 580,
+    "keep": [
+      [
+        4,
+        523
+      ]
+    ],
+    "started_at": "2027-01-01T06:19:16.962+08:00",
+    "output_start": 9490
+  },
+  {
+    "chapter": "20　城市仓库 · 第二团火焰",
+    "file": "27-flame-two.mp4",
+    "sha256": "b7eafdc7dafd142aaf007e8753f27083f4f6b38cc6ed94976594ea9162af6c64",
+    "frames": 540,
+    "keep": [
+      [
+        4,
+        58
+      ],
+      [
+        176,
+        275
+      ],
+      [
+        460,
+        540
+      ]
+    ],
+    "started_at": "2027-01-01T06:21:32.527+08:00",
+    "output_start": 10009
+  },
+  {
+    "chapter": "21　开通城市仓库站",
+    "file": "28-station.mp4",
+    "sha256": "07db8020e602df3d7fd491acad99891b21b9cb7f877e5790e61dd96d97981345",
+    "frames": 380,
+    "keep": [
+      [
+        20,
+        147
+      ],
+      [
+        239,
+        380
+      ]
+    ],
+    "started_at": "2027-01-01T06:25:53.377+08:00",
+    "output_start": 10242
+  },
+  {
+    "chapter": "22　水晶山峰 · 再攀竖井",
+    "file": "29-crystal-ascent.mp4",
+    "sha256": "4bf0791959c739d1301adb1201395eaf2654e9e98c837f6f766e00549b3d19fe",
+    "frames": 580,
+    "keep": [
+      [
+        4,
+        142
+      ],
+      [
+        254,
+        296
+      ],
+      [
+        400,
+        444
+      ],
+      [
+        529,
+        543
+      ]
+    ],
+    "started_at": "2027-01-01T06:47:03.375+08:00",
+    "output_start": 10510
+  }
+]

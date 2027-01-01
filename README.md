@@ -4,6 +4,10 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 
 [查看 63 项中英成就清单](docs/achievements.md)
 
+**[下载实战连续版 · 8 分 57.4 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/hollow-knight-continuous.mp4)** · [22 个章节与原片对照](docs/continuous.md)
+
+31 段实机录像按时间合为一条，含跑图、战斗和获取能力的过程。已剪去暂停及菜单，保持原速、无声。部分路程当时没有录到，画面会有跳转。
+
 [第一辑 · 3 分 42 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/part-01-highlights.mp4) · [第二辑 · 3 分 35 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/part-02-highlights.mp4) · [章节和剪辑说明](docs/highlights.md)
 
 [无声实战录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/tag/run-20270101) · [实战截图与经过](docs/run.md) · [手柄记录](records/progress.md) · [守卫往返明细](records/guard-trips.md) · [控制器说明与源码](controller/README.md)
