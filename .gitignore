@@ -12,4 +12,6 @@ __pycache__/
 bin/
 obj/
 private/
+clips/
+/*.mp4
 .vs/

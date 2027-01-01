@@ -8,6 +8,8 @@ Steam 版 [Hollow Knight](https://store.steampowered.com/app/367520/)，应用�
 
 31 段实机录像按时间合为一条，含跑图、战斗和获取能力的过程。已剪去暂停及菜单，保持原速、无声。部分路程当时没有录到，画面会有跳转。
 
+这批原片没有录制声音。后续录像已改用[游戏进程录音与发布核验流程](docs/recording.md)，历史录像保持原样。
+
 [第一辑 · 3 分 42 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/part-01-highlights.mp4) · [第二辑 · 3 分 35 秒](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/download/run-20270101/part-02-highlights.mp4) · [章节和剪辑说明](docs/highlights.md)
 
 [无声实战录像](https://github.com/Leiwenz/hollow-knight-vanilla-run/releases/tag/run-20270101) · [实战截图与经过](docs/run.md) · [手柄记录](records/progress.md) · [守卫往返明细](records/guard-trips.md) · [控制器说明与源码](controller/README.md)
